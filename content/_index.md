@@ -1,39 +1,12 @@
 ---
 banner:
   title: Focus on Training, Not Tracking
-  content: GYM App is a IOS app which helps you track your training with easy workout creation, single tap tracking and clean charts
-  image: /images/banner.png
-  button:
-    label: "Contact Us"
-    link: "/contact"
-
-# feature
-feature: 
-  title: Features
-  features:
-  - name: "Clean Code"
-    icon: "/images/code.svg"
-    content: "Lorem ipsum dolor sit amet consectetur adipisicing elit quam nihil"
-  - name: "Object Oriented"
-    icon: "/images/oop.svg"
-    content: "Lorem ipsum dolor sit amet consectetur adipisicing elit quam nihil"
-  - name: "24h Service"
-    icon: "/images/user-clock.svg"
-    content: "Lorem ipsum dolor sit amet consectetur adipisicing elit quam nihil"
-  - name: "Value for Money"
-    icon: "/images/love.svg"
-    content: "Lorem ipsum dolor sit amet consectetur adipisicing elit quam nihil"
-  - name: "Faster Response"
-    icon: "/images/speedometer.svg"
-    content: "Lorem ipsum dolor sit amet consectetur adipisicing elit quam nihil"
-  - name: "Cloud Support"
-    icon: "/images/cloud.svg"
-    content: "Lorem ipsum dolor sit amet consectetur adipisicing elit quam nihil"
+  content: "GYM: Progress Tracker is a workout log for iPhone. Build your program, log each set with one tap, and watch your strength climb on clean charts. The Annual plan starts with a 1-week free trial."
 
 # services
 services:
   - title: "Effortless Tracking"
-    content: "Say goodbye to spreadsheets and notebooks. Stay motivated with our clean, simple workout logging app. We provide everything you need, and nothing you don't."
+    content: "Say goodbye to spreadsheets and notebooks. Log each set with one tap, even with sweaty hands mid-workout. Everything you need, and nothing you don't."
     image: "/images/screens/one-tap-tracking.gif"
     button:
       enable: true
@@ -41,26 +14,20 @@ services:
       link: https://apps.apple.com/us/app/strength-log-by-gym/id1661838502
 
   - title: "Quickly Build Workouts"
-    content: "Efficiently create and customize your workouts with GYM App. Create personalized routines tailored to your fitness goals with ease."
+    content: "Create your own programs and workouts in minutes, or start from one of three ready-made programs and edit it to fit your goals."
     image: "/images/screens/quick-fill.gif"
     button:
       enable: true
       label: Check it out
       link: https://apps.apple.com/us/app/strength-log-by-gym/id1661838502
-  
+
   - title: "Chart Your Progress"
-    content: "Easily see your historical data and make decisions on how to make continual progress 💪"
+    content: "See your max weight, session volume and estimated one-rep max for every exercise, so you know what to lift next time 💪"
     image: "/images/screens/charting.gif"
     button:
       enable: true
       label: Check it out
       link: https://apps.apple.com/us/app/strength-log-by-gym/id1661838502
-
-# workflow
-workflow: 
-  title: "Experience the best workflow with us"
-  image: "/images/banner.svg"
-  description: ""
 
 reviews: 
   - user: Leveled up films
@@ -72,13 +39,4 @@ reviews:
   - user: xiaofu29
     title: The Perfect Workout Companion
     comment: I've found the ultimate workout tracker app that has transformed my fitness journey. Never need to take the notebooks and pens anymore. It offers easy setup for workout plans, allowing you to choose from a variety of pre-designed plans for different fitness goals. Tracking progress is a breeze with a simple tap, making it effortless to log workouts, sets, reps, and add notes. The app also provides a thorough overview of daily progress, including workout history and duration. It's a must-have tool for anyone serious about achieving their fitness goals.
-# call_to_action
-call_to_action:
-  title: Download Now
-  content: 
-  image: '/images/download_from_apple_store.svg'
-  button:
-    enable: true
-    label: "Contact Us"
-    link: "/contact"
 ---

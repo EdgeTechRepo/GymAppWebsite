@@ -18,6 +18,14 @@ const Base = ({
   const { base_url } = config.site;
   const router = useRouter();
 
+  // Absolute URL of this page, without query string or hash.
+  const path = router.asPath.split(/[?#]/)[0];
+  const pageUrl = `${base_url}${path}`;
+  const imagePath = image ? image : meta_image;
+  const imageUrl = imagePath.startsWith("http")
+    ? imagePath
+    : `${base_url}${imagePath.startsWith("/") ? "" : "/"}${imagePath}`;
+
   return (
     <>
       <Head>
@@ -29,7 +37,7 @@ const Base = ({
         </title>
 
         {/* canonical url */}
-        {canonical && <link rel="canonical" href={canonical} itemProp="url" />}
+        <link rel="canonical" href={canonical ? canonical : pageUrl} itemProp="url" />
 
         {/* noindex robots */}
         {noindex && <meta name="robots" content="noindex,nofollow" />}
@@ -57,10 +65,8 @@ const Base = ({
           content={plainify(description ? description : meta_description)}
         />
         <meta property="og:type" content="website" />
-        <meta
-          property="og:url"
-          content={`${base_url}/${router.asPath.replace("/", "")}`}
-        />
+        <meta property="og:site_name" content={config.site.title} />
+        <meta property="og:url" content={canonical ? canonical : pageUrl} />
 
         {/* twitter-title */}
         <meta
@@ -79,13 +85,13 @@ const Base = ({
         {/* og-image */}
         <meta
           property="og:image"
-          content={`${base_url}${image ? image : meta_image}`}
+          content={imageUrl}
         />
 
         {/* twitter-image */}
         <meta
           name="twitter:image"
-          content={`${base_url}${image ? image : meta_image}`}
+          content={imageUrl}
         />
         <meta name="twitter:card" content="summary_large_image" />
       </Head>
