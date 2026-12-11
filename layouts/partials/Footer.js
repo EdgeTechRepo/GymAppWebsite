@@ -8,7 +8,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 const Footer = () => {
-  const { copyright, footer_content } = config.params;
+  const { company } = config.params;
   const { footer } = menu;
   return (
     <footer className="section bg-theme-light pb-0">
@@ -34,13 +34,14 @@ const Footer = () => {
           {/* social icons */}
           <div className="md-12 sm:col-6 lg:col-3">
             <DownloadButton />
-            {/* {markdownify(footer_content, "p", "mt-3 mb-6")} */}
             <Social source={social} className="social-icons mt-2 mb-8" />
           </div>
         </div>
         {/* copyright */}
         <div className="border-t border-border py-6">
-          {markdownify(copyright, "p", "text-sm text-center")}
+          <p className="text-sm text-center">
+            ©{new Date().getFullYear()} by {company}
+          </p>
         </div>
       </div>
     </footer>

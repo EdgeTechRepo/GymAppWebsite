@@ -1,12 +1,12 @@
 {
   "site": {
-    "title": "Gym App",
-    "base_url": "/",
+    "title": "GYM: Progress Tracker",
+    "base_url": "https://www.getyourmetrics.com",
     "favicon": "/images/favicon.png",
     "logo": "/images/logo.png",
     "logo_width": "48",
     "logo_height": "48",
-    "logo_text": "Strengthlog"
+    "logo_text": "GYM: Progress Tracker"
   },
   "appStore": {
     "apple": "https://apps.apple.com/us/app/strength-log-by-gym/id1661838502"
@@ -24,12 +24,11 @@
   "params": {
     "contact_form_action": "",
     "tag_manager_id": "",
-    "footer_content": "Lorem ipsum dolor sit amet, consectetur elit. Consjat tristique eget amet, tempus eu at cttur.",
-    "copyright": "©2024 by the Edge Tech Apps, LLC"
+    "company": "Edge Tech Apps, LLC"
   },
   "metadata": {
-    "meta_author": "GymApp",
-    "meta_image": "images/og_image.jpg",
-    "meta_description": "Gym App is the best tracking tool for your strength log"
+    "meta_author": "Kevin Zhang",
+    "meta_image": "/images/og_image.jpg",
+    "meta_description": "GYM: Progress Tracker is a simple iPhone workout log. Build your program, log sets in one tap, and chart your strength and one-rep max over time."
   }
 }
