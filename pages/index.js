@@ -12,13 +12,48 @@ import { DeviceFrameset } from 'react-device-frameset'
 import 'react-device-frameset/styles/marvel-devices.min.css'
 import { DownloadButton } from "@layouts/components/DownloadButton";
 import { Reivew } from "@layouts/components/Review";
+import LoopVideo from "@layouts/components/LoopVideo";
+import JsonLd from "@layouts/components/JsonLd";
+import social from "@config/social.json";
 
-const Home = ({ frontmatter }) => {
+const Home = ({ frontmatter, plans }) => {
   const { banner, services, reviews } = frontmatter;
-  const { title } = config.site;
+  const { title, base_url, logo } = config.site;
+
+  const organization = {
+    "@type": "Organization",
+    "@id": `${base_url}/#organization`,
+    name: config.params.company,
+    url: base_url,
+    logo: `${base_url}${logo}`,
+    sameAs: [social.instagram, config.appStore.apple].filter(Boolean),
+  };
+  const app = {
+    "@type": "MobileApplication",
+    name: title,
+    operatingSystem: "iOS",
+    applicationCategory: "HealthApplication",
+    description: config.metadata.meta_description,
+    url: base_url,
+    downloadUrl: config.appStore.apple,
+    installUrl: config.appStore.apple,
+    image: `${base_url}${config.metadata.meta_image}`,
+    publisher: { "@id": `${base_url}/#organization` },
+    offers: plans.map((plan) => ({
+      "@type": "Offer",
+      name: plan.title,
+      price: plan.price,
+      priceCurrency: "USD",
+      url: config.appStore.apple,
+    })),
+  };
 
   return (
     <Base title={title}>
+      <JsonLd
+        id="home"
+        data={{ "@context": "https://schema.org", "@graph": [organization, app] }}
+      />
       {/* Banner */}
       <section className="section pb-[50px]">
         <div className="container">
@@ -111,7 +146,14 @@ const Home = ({ frontmatter }) => {
                   <div className={"scale-[80%] ml-[-31.25px]  my-[-82px]"}>
                     <DeviceFrameset device="iPhone X" color="gold" width={380} height={820}>
                       <div className={" bg-bg h-full"}>
-                        <Image className={"pt-6"} src={service?.image} width={380} height={772} alt={service.title} />
+                        <LoopVideo
+                          className={"pt-6"}
+                          src={service?.image}
+                          width={380}
+                          height={772}
+                          title={service.title}
+                          eager={index === 0}
+                        />
                       </div>
                     </DeviceFrameset>
                   </div>
@@ -171,7 +213,18 @@ const Home = ({ frontmatter }) => {
       </section>
 
       <section className={"container text-center py-12 "}>
-        <h2>Start to use GYM</h2>
+        <h2>Start your 1-week free trial</h2>
+        <p className="mt-4">
+          The free trial comes with the Annual plan.{" "}
+          <Link href="/pricing" className="text-primary">
+            See all plans
+          </Link>{" "}
+          or{" "}
+          <Link href="/faq" className="text-primary">
+            read the FAQ
+          </Link>
+          .
+        </p>
         <DownloadButton />
       </section>
 
@@ -184,9 +237,11 @@ const Home = ({ frontmatter }) => {
 export const getStaticProps = async () => {
   const homePage = await getListPage("content/_index.md");
   const { frontmatter } = homePage;
+  const pricingPage = await getListPage("content/pricing.md");
   return {
     props: {
       frontmatter,
+      plans: pricingPage.frontmatter.plans,
     },
   };
 };
