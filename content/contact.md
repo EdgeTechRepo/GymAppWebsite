@@ -1,12 +1,9 @@
 ---
 title: "Contact Us"
+meta_title: "Contact GYM: Progress Tracker support"
+description: "Get help with GYM: Progress Tracker. Email [support@getyourmetrics.com](mailto:support@getyourmetrics.com), or check the FAQ for the free trial, plans, backups and cancelling."
 layout: "contact"
 draft: false
-info: 
-  # title: Why you should contact us!
-  description: For any issue you have, don't hesitate to connect with us through our support email [support@getyourmetrics.com](mailto:support@getyourmetrics.com)
-  # contacts: 
-    # - "phone: +88 125 256 452"
-    # - "Mail: [info@bigspring.com](mailto:info@bigspring.com)"
-    # - "Address: 360 Main rd, Rio, Brazil"
+info:
+  description: For any issue you have, don't hesitate to connect with us through our support email [support@getyourmetrics.com](mailto:support@getyourmetrics.com). Many questions about the free trial, plans and backups are answered in the [FAQ](/faq).
 ---

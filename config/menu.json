@@ -9,6 +9,14 @@
       "url": "/pricing"
     },
     {
+      "name": "FAQ",
+      "url": "/faq"
+    },
+    {
+      "name": "About",
+      "url": "/about"
+    },
+    {
       "name": "Contact",
       "url": "/contact"
     }
@@ -20,11 +28,28 @@
         {
           "text": "Pricing",
           "url": "/pricing"
+        },
+        {
+          "text": "FAQ",
+          "url": "/faq"
         }
       ]
     },
     {
-      "name": "Support",
+      "name": "Company",
+      "menu": [
+        {
+          "text": "About",
+          "url": "/about"
+        },
+        {
+          "text": "Contact",
+          "url": "/contact"
+        }
+      ]
+    },
+    {
+      "name": "Legal",
       "menu": [
         {
           "text": "Privacy Policy",

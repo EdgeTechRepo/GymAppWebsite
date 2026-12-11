@@ -7,27 +7,27 @@ banner:
 services:
   - title: "Effortless Tracking"
     content: "Say goodbye to spreadsheets and notebooks. Log each set with one tap, even with sweaty hands mid-workout. Everything you need, and nothing you don't."
-    image: "/images/screens/one-tap-tracking.gif"
+    image: "/images/screens/one-tap-tracking"
     button:
       enable: true
-      label: Check it out
+      label: "Download GYM: Progress Tracker"
       link: https://apps.apple.com/us/app/strength-log-by-gym/id1661838502
 
   - title: "Quickly Build Workouts"
     content: "Create your own programs and workouts in minutes, or start from one of three ready-made programs and edit it to fit your goals."
-    image: "/images/screens/quick-fill.gif"
+    image: "/images/screens/quick-fill"
     button:
       enable: true
-      label: Check it out
-      link: https://apps.apple.com/us/app/strength-log-by-gym/id1661838502
+      label: "Compare plans and the free trial"
+      link: /pricing
 
   - title: "Chart Your Progress"
     content: "See your max weight, session volume and estimated one-rep max for every exercise, so you know what to lift next time 💪"
-    image: "/images/screens/charting.gif"
+    image: "/images/screens/charting"
     button:
       enable: true
-      label: Check it out
-      link: https://apps.apple.com/us/app/strength-log-by-gym/id1661838502
+      label: "Questions? Read the FAQ"
+      link: /faq
 
 reviews: 
   - user: Leveled up films
