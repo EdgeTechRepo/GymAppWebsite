@@ -5,6 +5,13 @@ import Link from "next/link";
 
 const Posts = ({ posts }) => {
   const { blog_folder, summary_length } = config.settings;
+  if (!posts.length) {
+    return (
+      <p className="section pb-0 text-center">
+        No articles yet. Check back soon.
+      </p>
+    );
+  }
   return (
     <div className="section row pb-0">
       <div className="col-12 pb-12 lg:pb-24">

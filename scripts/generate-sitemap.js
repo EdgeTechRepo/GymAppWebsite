@@ -10,8 +10,7 @@ const CONTENT_DIR = path.join(__dirname, "..", "content");
 const OUTPUT = path.join(__dirname, "..", "public", "sitemap.xml");
 
 // Template pages that should not be indexed.
-// faq is still placeholder text: remove it from this list once it has real answers.
-const EXCLUDE = new Set(["404", "elements", "faq"]);
+const EXCLUDE = new Set(["404"]);
 
 const pages = fs
   .readdirSync(CONTENT_DIR)
