@@ -4,6 +4,15 @@ import Link from "next/link";
 // "/ month", "/ year", or "one-time" for a plan that never renews.
 const priceSuffix = (type) => (type === "one-time" ? "one-time" : `/ ${type}`);
 
+// Whole percent a yearly plan saves against 12 months of the monthly plan,
+// rounded down so it never overstates the saving. Null without a monthly plan.
+const yearlySavingsPercent = (yearlyPrice, plans) => {
+  const monthly = plans.find((plan) => plan.type === "month");
+  if (!monthly) return null;
+  const percent = Math.floor((1 - yearlyPrice / (monthly.price * 12)) * 100);
+  return percent > 0 ? percent : null;
+};
+
 function Pricing({ data }) {
   const {
     frontmatter: { title, plans, note },
@@ -28,6 +37,14 @@ function Pricing({ data }) {
                 {plan.type === "year" && (
                   <p className="mt-2 text-sm">
                     About ${(Math.floor((plan.price / 12) * 100) / 100).toFixed(2)} a month
+                    {yearlySavingsPercent(plan.price, plans) && (
+                      <>
+                        {" · "}
+                        <strong className="text-primary">
+                          Save {yearlySavingsPercent(plan.price, plans)}% vs Monthly
+                        </strong>
+                      </>
+                    )}
                   </p>
                 )}
                 <h3 className="h5 mt-2 font-normal text-text">
