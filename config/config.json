@@ -23,7 +23,8 @@
   },
   "params": {
     "tag_manager_id": "",
-    "company": "Edge Tech Apps, LLC"
+    "company": "Edge Tech Apps, LLC",
+    "support_email": "support@getyourmetrics.com"
   },
   "metadata": {
     "meta_author": "Kevin Zhang",

@@ -1,12 +1,9 @@
 import config from "@config/config.json";
 import Base from "@layouts/Baseof";
 import { markdownify } from "@lib/utils/textConverter";
-import Image from "next/image";
-import Link from "next/link";
-import { Autoplay, Pagination } from "swiper";
+import { Autoplay } from "swiper";
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/swiper.min.css";
-// import 'swiper/css/pagination';
 import { getListPage } from "../lib/contentParser";
 import { DeviceFrameset } from 'react-device-frameset'
 import 'react-device-frameset/styles/marvel-devices.min.css'
@@ -16,8 +13,21 @@ import LoopVideo from "@layouts/components/LoopVideo";
 import JsonLd from "@layouts/components/JsonLd";
 import social from "@config/social.json";
 
+// Billing period of each plan type in pricing.md, as an ISO 8601 duration.
+const BILLING_DURATION = { month: "P1M", year: "P1Y" };
+
 const Home = ({ frontmatter, plans }) => {
-  const { banner, services, reviews } = frontmatter;
+  const {
+    meta_title,
+    description,
+    app_description,
+    banner,
+    sections,
+    reviews_title,
+    reviews_content,
+    reviews,
+    closing,
+  } = frontmatter;
   const { title, base_url, logo } = config.site;
 
   const organization = {
@@ -30,26 +40,43 @@ const Home = ({ frontmatter, plans }) => {
   };
   const app = {
     "@type": "MobileApplication",
+    "@id": `${base_url}/#app`,
     name: title,
-    operatingSystem: "iOS",
+    operatingSystem: "iOS 16.4 or later",
     applicationCategory: "HealthApplication",
-    description: config.metadata.meta_description,
-    url: base_url,
+    description: app_description,
+    url: `${base_url}/`,
     downloadUrl: config.appStore.apple,
     installUrl: config.appStore.apple,
     image: `${base_url}${config.metadata.meta_image}`,
     publisher: { "@id": `${base_url}/#organization` },
-    offers: plans.map((plan) => ({
-      "@type": "Offer",
-      name: plan.title,
-      price: plan.price,
-      priceCurrency: "USD",
-      url: config.appStore.apple,
-    })),
+    offers: plans.map((plan) => {
+      const price = String(plan.price);
+      const offer = {
+        "@type": "Offer",
+        name: plan.title,
+        price,
+        priceCurrency: "USD",
+        url: config.appStore.apple,
+      };
+      const billingDuration = BILLING_DURATION[plan.type];
+      if (billingDuration) {
+        offer.priceSpecification = {
+          "@type": "UnitPriceSpecification",
+          price,
+          priceCurrency: "USD",
+          billingDuration,
+        };
+      }
+      return offer;
+    }),
   };
 
+  // Sections with a screen recording alternate sides; count only those.
+  let imageIndex = 0;
+
   return (
-    <Base title={title}>
+    <Base title={title} meta_title={meta_title} description={description}>
       <JsonLd
         id="home"
         data={{ "@context": "https://schema.org", "@graph": [organization, app] }}
@@ -62,139 +89,85 @@ const Home = ({ frontmatter, plans }) => {
               <h1 className="font-primary font-bold">{banner.title}</h1>
               <p className="mt-4 lg:mx-40">{markdownify(banner.content)}</p>
               <DownloadButton />
-              {/* <Image
-                className="mx-auto mt-12 rounded-lg"
-                src={banner.image}
-                width={750}
-                height={390}
-                alt="banner image"
-                priority
-              /> */}
+              {markdownify(banner.note, "p", "mt-4 text-sm")}
             </div>
           </div>
-
         </div>
       </section>
 
-      {/* Features */}
-      {/* <section className="section bg-theme-light">
-        <div className="container">
-          <div className="text-center">
-            <h2>{markdownify(feature.title)}</h2>
-          </div>
-          <div className="mt-8 grid gap-x-8 gap-y-6 sm:grid-cols-2 lg:grid-cols-3">
-            {feature.features.map((item, i) => (
-              <div
-                className="feature-card rounded-xl bg-white p-5 pb-8 text-center"
-                key={`feature-${i}`}
-              >
-                {item.icon && (
-                  <Image
-                    className="mx-auto"
-                    src={item.icon}
-                    width={30}
-                    height={30}
-                    alt=""
-                  />
-                )}
-                <div className="mt-4">
-                  {markdownify(item.name, "h3", "h5")}
-                  <p className="mt-3">{item.content}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section> */}
+      {/* Questions and answers */}
+      {sections.map((section, index) => {
+        const shaded = index % 2 > 0 ? "bg-theme-light" : "";
+        const answer = (
+          <>
+            <h2 className="font-bold leading-[40px]">{section.title}</h2>
+            {markdownify(section.content, "div", "content mt-4")}
+            {section.quote && (
+              <figure className="mt-6 border-l-4 border-primary pl-4">
+                <blockquote className="italic">“{section.quote.text}”</blockquote>
+                <figcaption className="mt-2 text-sm">
+                  — {section.quote.author}
+                </figcaption>
+              </figure>
+            )}
+          </>
+        );
 
-      {/* services */}
-      {services.map((service, index) => {
-        const isOdd = index % 2 > 0;
+        if (!section.image) {
+          return (
+            <section key={`section-${index}`} className={`py-12 ${shaded}`}>
+              <div className="container">
+                <div className="mx-auto max-w-[720px] p-2">{answer}</div>
+              </div>
+            </section>
+          );
+        }
+
+        const textFirst = imageIndex % 2 > 0;
+        const eager = imageIndex === 0;
+        imageIndex += 1;
         return (
-          <section
-            key={`service-${index}`}
-            className={`section ${isOdd && "bg-theme-light"}`}
-          >
+          <section key={`section-${index}`} className={`section ${shaded}`}>
             <div className="container">
               <div className="items-center gap-8 md:grid md:grid-cols-2">
-                {/* Content */}
                 <div
-                  className={`mt-5 md:mt-0 p-2 max-w-[500px] ${!isOdd && "md:order-2"
-                    }`}
+                  className={`mt-5 md:mt-0 p-2 max-w-[500px] ${!textFirst && "md:order-2"}`}
                 >
-                  <h2 className="font-bold leading-[40px]">{service?.title}</h2>
-                  <p className="mt-4 mb-2">{service?.content}</p>
-                  {service.button.enable && (
-                    <Link
-                      href={service?.button.link}
-                      className="cta-link inline-flex items-center text-primary"
-                    >
-                      {service?.button.label}
-                      <Image
-                        className="ml-1"
-                        src="/images/arrow-right.svg"
-                        width={18}
-                        height={14}
-                        alt="arrow"
-                      />
-                    </Link>
-                  )}
+                  {answer}
                 </div>
-
-                {/* Image */}
-                <div className={`${!isOdd && "md:order-1"}`}>
+                <div className={`${!textFirst && "md:order-1"}`}>
                   <div className={"scale-[80%] ml-[-31.25px]  my-[-82px]"}>
                     <DeviceFrameset device="iPhone X" color="gold" width={380} height={820}>
                       <div className={" bg-bg h-full"}>
                         <LoopVideo
                           className={"pt-6"}
-                          src={service?.image}
+                          src={section.image}
                           width={380}
                           height={772}
-                          title={service.title}
-                          eager={index === 0}
+                          title={section.title}
+                          eager={eager}
                         />
                       </div>
                     </DeviceFrameset>
                   </div>
-
                 </div>
-
-
               </div>
             </div>
           </section>
         );
       })}
 
-      {/* workflow */}
-      {/* <section className="section pb-0">
-        <div className="mb-8 text-center">
-          {markdownify(
-            workflow.title,
-            "h2",
-            "mx-auto max-w-[400px] font-bold leading-[44px]"
-          )}
-          {markdownify(workflow.description, "p", "mt-3")}
-        </div>
-        <Image
-          src={workflow.image}
-          alt="workflow image"
-          width={1920}
-          height={296}
-        />
-      </section> */}
-
+      {/* Reviews */}
       <section className={"bg-theme-light py-12"}>
-        <div className={"container text-center"}>
-          <h2>Customer Reviews</h2>
+        <div className={"container"}>
+          <div className="mx-auto max-w-[720px] p-2 text-center">
+            <h2>{reviews_title}</h2>
+            {markdownify(reviews_content, "p", "mt-4")}
+          </div>
         </div>
         <div className={"flex items-center justify-center my-8 container "}>
           <Swiper
             modules={[Autoplay]}
-            // pagination={
-            //   { clickable: true }
-            // }
             autoplay={{
               delay: 5000,
               disableOnInteraction: false,
@@ -207,29 +180,14 @@ const Home = ({ frontmatter, plans }) => {
               </SwiperSlide>)
             }
           </Swiper>
-
-
         </div>
       </section>
 
+      {/* Closing call to action */}
       <section className={"container text-center py-12 "}>
-        <h2>Start your 1-week free trial</h2>
-        <p className="mt-4">
-          The free trial comes with the Annual plan.{" "}
-          <Link href="/pricing" className="text-primary">
-            See all plans
-          </Link>{" "}
-          or{" "}
-          <Link href="/faq" className="text-primary">
-            read the FAQ
-          </Link>
-          .
-        </p>
+        <p className="h3">{closing}</p>
         <DownloadButton />
       </section>
-
-      {/* Cta */}
-      {/* <Cta cta={call_to_action} /> */}
     </Base>
   );
 };

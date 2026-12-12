@@ -8,7 +8,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 const Footer = () => {
-  const { company } = config.params;
+  const { company, support_email } = config.params;
   const { footer } = menu;
   return (
     <footer className="section bg-theme-light pb-0">
@@ -34,6 +34,9 @@ const Footer = () => {
           {/* social icons */}
           <div className="md-12 sm:col-6 lg:col-3">
             <DownloadButton />
+            <p className="mt-4">
+              <a href={`mailto:${support_email}`}>{support_email}</a>
+            </p>
             <Social source={social} className="social-icons mt-2 mb-8" />
           </div>
         </div>
