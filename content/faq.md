@@ -1,23 +1,40 @@
 ---
 title: Frequently Asked Questions
+meta_title: "FAQ: GYM: Progress Tracker"
+description: "Answers about GYM: Progress Tracker: the free trial, Monthly, Annual and Lifetime plans, cloud backup, cancelling, and building your own program."
 layout: faq
 draft: false
 faqs:
-- title: Will updates also be free?
-  answer: Lorem, [link](https://www.example.com) ipsum dolor sit amet consectetur adipisicing elit. Cumque praesentium nisi officiis maiores quia sapiente totam omnis vel sequi corporis ipsa incidunt reprehenderit recusandae maxime perspiciatis iste placeat architecto, mollitia delectus ut ab quibusdam. Magnam cumque numquam tempore reprehenderit illo, unde cum omnis vel sed temporibus, repudiandae impedit nam ad enim porro, qui labore fugiat quod suscipit fuga necessitatibus. Perferendis, ipsum? Cum, reprehenderit. Sapiente atque quam vitae, magnam dolore consequatur temporibus harum odit ab id quo qui aspernatur aliquid officiis sit error asperiores eveniet quibusdam, accusantium enim recusandae quas ea est! Quaerat omnis, placeat vitae laboriosam doloremque recusandae mollitia minima!
+- title: "Is GYM: Progress Tracker free?"
+  answer: "The app is free to download. Tracking needs a plan, and the Annual plan starts with a 1-week free trial. See [Pricing](/pricing) for all three plans."
 
-- title: Discounts for students and Non Profit Organizations?
-  answer: Lorem, ipsum dolor sit amet consectetur adipisicing elit. Cumque praesentium nisi officiis maiores quia sapiente totam omnis vel sequi corporis ipsa incidunt reprehenderit recusandae maxime perspiciatis iste placeat architecto, mollitia delectus [link](https://www.example.com) ut ab quibusdam. Magnam cumque numquam tempore reprehenderit illo, unde cum omnis vel sed temporibus, repudiandae impedit nam ad enim porro, qui labore fugiat quod suscipit fuga necessitatibus. Perferendis, ipsum? Cum, reprehenderit. Sapiente atque quam vitae, magnam dolore consequatur temporibus harum odit ab id quo qui aspernatur aliquid officiis sit error asperiores eveniet quibusdam, accusantium enim recusandae quas ea est! Quaerat omnis, placeat vitae laboriosam doloremque recusandae mollitia minima!
+- title: How long is the free trial?
+  answer: "One week, on the Annual plan. If you cancel before the week ends, you aren't charged. The Monthly and Lifetime plans don't include a trial."
 
-- title: I need something unique, Can you make it?
-  answer: Lorem, [link](https://www.example.com) ipsum dolor sit amet consectetur adipisicing elit. Cumque praesentium nisi officiis maiores quia sapiente totam omnis vel sequi corporis ipsa incidunt reprehenderit recusandae maxime perspiciatis iste placeat architecto, mollitia delectus ut ab quibusdam. Magnam cumque numquam tempore reprehenderit illo, unde cum omnis vel sed temporibus, repudiandae impedit nam ad enim porro, qui labore fugiat quod suscipit fuga necessitatibus. Perferendis, ipsum? Cum, reprehenderit. Sapiente atque quam vitae, magnam dolore consequatur temporibus harum odit ab id quo qui aspernatur aliquid officiis sit error asperiores eveniet quibusdam, accusantium enim recusandae quas ea est! Quaerat omnis, placeat vitae laboriosam doloremque recusandae mollitia minima!
+- title: What do the Monthly, Annual and Lifetime plans include?
+  answer: "All three unlock the same app. Monthly is $4.99 a month, Annual is $39.99 a year, and Lifetime is $119.99 once, with no renewal. The only differences are how you pay and that Annual comes with the free trial."
 
-- title: Is there any documentation and support?
-  answer: Lorem, [link](https://www.example.com) ipsum dolor sit amet consectetur adipisicing elit. Cumque praesentium nisi officiis maiores quia sapiente totam omnis vel sequi corporis ipsa incidunt reprehenderit recusandae maxime perspiciatis iste placeat architecto, mollitia delectus ut ab quibusdam. Magnam cumque numquam tempore reprehenderit illo, unde cum omnis vel sed temporibus, repudiandae impedit nam ad enim porro, qui labore fugiat quod suscipit fuga necessitatibus. Perferendis, ipsum? Cum, reprehenderit. Sapiente atque quam vitae, magnam dolore consequatur temporibus harum odit ab id quo qui aspernatur aliquid officiis sit error asperiores eveniet quibusdam, accusantium enim recusandae quas ea est! Quaerat omnis, placeat vitae laboriosam doloremque recusandae mollitia minima!
+- title: Does it work on Android?
+  answer: "Not yet. GYM: Progress Tracker is iPhone only for now."
 
-- title: Any refunds?
-  answer: Lorem, ipsum dolor sit amet consectetur adipisicing elit. Cumque praesentium nisi officiis maiores quia sapiente totam omnis vel sequi corporis ipsa incidunt reprehenderit recusandae maxime perspiciatis iste placeat architecto, mollitia delectus [link](https://www.example.com) ut ab quibusdam. Magnam cumque numquam tempore reprehenderit illo, unde cum omnis vel sed temporibus, repudiandae impedit nam ad enim porro, qui labore fugiat quod suscipit fuga necessitatibus. Perferendis, ipsum? Cum, reprehenderit. Sapiente atque quam vitae, magnam dolore consequatur temporibus harum odit ab id quo qui aspernatur aliquid officiis sit error asperiores eveniet quibusdam, accusantium enim recusandae quas ea est! Quaerat omnis, placeat vitae laboriosam doloremque recusandae mollitia minima!
+- title: Are my workouts backed up?
+  answer: "Yes. You sign in with Apple or Google, and on a paid plan your workouts back up to the cloud. On a new iPhone, sign in with the same account and choose Restore to bring them back. During the free trial, workouts stay on your phone until the paid plan starts. Free promotions, such as free Lifetime access, don't include cloud backup: your workouts are saved only on your phone and can't be restored on another one."
 
-- title: What is a product key?
-  answer: Lorem, [link](https://www.example.com) ipsum dolor sit amet consectetur adipisicing elit. Cumque praesentium nisi officiis maiores quia sapiente totam omnis vel sequi corporis ipsa incidunt reprehenderit recusandae maxime perspiciatis iste placeat architecto, mollitia delectus ut ab quibusdam. Magnam cumque numquam tempore reprehenderit illo, unde cum omnis vel sed temporibus, repudiandae impedit nam ad enim porro, qui labore fugiat quod suscipit fuga necessitatibus. Perferendis, ipsum? Cum, reprehenderit. Sapiente atque quam vitae, magnam dolore consequatur temporibus harum odit ab id quo qui aspernatur aliquid officiis sit error asperiores eveniet quibusdam, accusantium enim recusandae quas ea est! Quaerat omnis, placeat vitae laboriosam doloremque recusandae mollitia minima!
+- title: How do I cancel?
+  answer: "Plans are billed by Apple, so you cancel in your iPhone's Settings: tap your name, then Subscriptions, then GYM. Subscriptions renew automatically unless you cancel at least one day before renewal."
+
+- title: Can I bring my own program?
+  answer: "Yes. Build your own programs, workouts and exercises, with your own sets, reps and weights. New accounts also get three starter programs (Full Body, Upper Lower and Push Pull Legs) that you can edit or delete."
+
+- title: What progress can I see?
+  answer: "Each exercise has a chart of your max weight, session volume and estimated one-rep max over time, plus the sets you logged on any past day."
+
+- title: I reinstalled the app or got a new phone. How do I get my plan back?
+  answer: "Sign in with the same Apple or Google account. If your plan doesn't show up, tap Restore Purchases in the app, using the Apple ID you bought it with."
+
+- title: How do I get a refund?
+  answer: "Apple handles all payments and refunds. You can request one at [reportaproblem.apple.com](https://reportaproblem.apple.com)."
+
+- title: How do I contact support?
+  answer: "Email [support@getyourmetrics.com](mailto:support@getyourmetrics.com) and we'll get back to you."
 ---

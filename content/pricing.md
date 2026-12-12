@@ -12,7 +12,7 @@ plans:
     - Chart for history
     - Unlimited workouts
   button:
-    label: Get started for free (1 month)
+    label: Start your 7-day free trial
     link: "https://apps.apple.com/us/app/strength-log-by-gym/id1661838502"
 
 # - title: Professional Plan

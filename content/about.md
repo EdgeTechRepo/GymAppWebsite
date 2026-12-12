@@ -12,6 +12,6 @@ info:
     url: https://www.skool.com/gym-strength/about # class link you want to put on the page
   connectMe:
     - You can follow me on [Instagram](https://www.instagram.com/getyourmetrics)
-    - You can send email to [support@getyoumetrics.com](mailto:support@getyoumetrics.com)
+    - You can send email to [support@getyourmetrics.com](mailto:support@getyourmetrics.com)
   
 ---
