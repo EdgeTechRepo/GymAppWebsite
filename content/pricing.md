@@ -1,54 +1,49 @@
 ---
 title: Pricing
+meta_title: "Pricing: GYM: Progress Tracker"
+description: "GYM: Progress Tracker costs $4.99 a month, $39.99 a year with a 1-week free trial, or $119.99 once for Lifetime. Every plan unlocks the full app."
 layout: pricing
 draft: false
 plans:
-- title: Monthly Plan
-  subtitle: 
+- title: Monthly
+  subtitle: Pay as you go
   price: 4.99
   type: month
   features:
-    - Single tap tracking
-    - Chart for history
-    - Unlimited workouts
+    - One-tap set tracking
+    - Unlimited programs and workouts
+    - Progress charts and one-rep max
+    - Cloud backup
   button:
-    label: Start your 7-day free trial
+    label: Get Monthly
     link: "https://apps.apple.com/us/app/strength-log-by-gym/id1661838502"
 
-# - title: Professional Plan
-#   subtitle: Best For Professionals
-#   price: 69
-#   type: month
-#   recommended: true
-#   features:
-#     - Express Service
-#     - Customs Clearance
-#     - Time-Critical Services
-#     - Cloud Service
-#     - Best Dashboard
-#   button:
-#     label: Get started
-#     link: "/contact"
-
-# - title: Business Plan
-#   subtitle: Best For Large Individuals
-#   price: 99
-#   type: month
-#   features:
-#     - Express Service
-#     - Customs Clearance
-#     - Time-Critical Services
-#   button:
-#     label: Get started
-#     link: "/contact"
-
-call_to_action:
-  title: Need a larger plan?
-  content: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Consequat tristique eget amet, tempus eu at consecttur.
-  image: '/images/cta.svg'
+- title: Annual
+  subtitle: Includes a 1-week free trial
+  price: 39.99
+  type: year
+  recommended: true
+  features:
+    - One-tap set tracking
+    - Unlimited programs and workouts
+    - Progress charts and one-rep max
+    - Cloud backup
   button:
-    enable: true
-    label: "Contact Us"
-    link: "/contact"
-    
+    label: Start your 1-week free trial
+    link: "https://apps.apple.com/us/app/strength-log-by-gym/id1661838502"
+
+- title: Lifetime
+  subtitle: Pay once, keep it forever
+  price: 119.99
+  type: one-time
+  features:
+    - One-tap set tracking
+    - Unlimited programs and workouts
+    - Progress charts and one-rep max
+    - Cloud backup
+  button:
+    label: Get Lifetime
+    link: "https://apps.apple.com/us/app/strength-log-by-gym/id1661838502"
+
+note: "Monthly and Annual renew automatically until you cancel in your iPhone's Settings. Questions about the free trial, cancelling or backups? [Read the FAQ](/faq)."
 ---

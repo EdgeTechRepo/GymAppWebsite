@@ -14,7 +14,7 @@ import { DownloadButton } from "@layouts/components/DownloadButton";
 import { Reivew } from "@layouts/components/Review";
 
 const Home = ({ frontmatter }) => {
-  const { banner, feature, services, workflow, call_to_action, reviews } = frontmatter;
+  const { banner, services, reviews } = frontmatter;
   const { title } = config.site;
 
   return (

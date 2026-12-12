@@ -4,12 +4,12 @@ import Link from "next/link";
 
 const Logo = ({ src }) => {
   // destructuring items from config object
-  const { base_url, logo, logo_width, logo_height, logo_text, title } =
+  const { logo, logo_width, logo_height, logo_text, title } =
     config.site;
 
   return (
     <Link
-      href={base_url}
+      href="/"
       className="navbar-brand block py-1"
       style={{
         height: logo_height.replace("px", "") + "px",
