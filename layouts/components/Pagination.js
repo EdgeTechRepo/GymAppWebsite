@@ -74,20 +74,14 @@ const Pagination = ({ section, currentPage, totalPages }) => {
                 </span>
               ) : (
                 <Link
-                  legacyBehavior={true}
                   href={
                     i === 0
                       ? `${section ? "/" + section : "/"}`
                       : `${section ? "/" + section : ""}/page/${pagination}`
                   }
-                  passHref
+                  className="rounded-md bg-theme-light px-4 py-2 text-dark hover:bg-primary hover:text-white"
                 >
-                  <a
-                    aria-current="page"
-                    className={`rounded-md  bg-theme-light px-4 py-2 text-dark hover:bg-primary hover:text-white`}
-                  >
-                    {pagination}
-                  </a>
+                  {pagination}
                 </Link>
               )}
             </React.Fragment>

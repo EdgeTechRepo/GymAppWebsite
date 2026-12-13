@@ -4,6 +4,7 @@
 const fs = require("fs");
 const path = require("path");
 const matter = require("gray-matter");
+const { publishedBlogSlugs } = require("./blog-posts");
 
 const SITE_URL = "https://www.getyourmetrics.com";
 const CONTENT_DIR = path.join(__dirname, "..", "content");
@@ -24,7 +25,13 @@ const pages = fs
   .map(({ slug }) => `/${slug}`)
   .sort();
 
-const urls = ["/", ...pages];
+// The blog index and its posts are listed only once there is at least one post.
+const blogSlugs = publishedBlogSlugs();
+const blogUrls = blogSlugs.length
+  ? ["/blogs", ...blogSlugs.sort().map((slug) => `/blogs/${slug}`)]
+  : [];
+
+const urls = ["/", ...pages, ...blogUrls];
 
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

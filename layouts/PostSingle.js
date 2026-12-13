@@ -21,8 +21,7 @@ const PostSingle = ({ frontmatter, content, mdxContent }) => {
                   width="1000"
                   alt={title}
                   priority={true}
-                  layout="responsive"
-                  className="rounded-lg"
+                  className="h-auto w-full rounded-lg"
                 />
               )}
               {markdownify(title, "h1", "h2 mb-6 mt-6 text-left")}

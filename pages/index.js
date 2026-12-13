@@ -72,9 +72,6 @@ const Home = ({ frontmatter, plans }) => {
     }),
   };
 
-  // Sections with a screen recording alternate sides; count only those.
-  let imageIndex = 0;
-
   return (
     <Base title={title} meta_title={meta_title} description={description}>
       <JsonLd
@@ -123,9 +120,12 @@ const Home = ({ frontmatter, plans }) => {
           );
         }
 
+        // Sections with a screen recording alternate sides; count only those.
+        const imageIndex = sections
+          .slice(0, index)
+          .filter((earlier) => earlier.image).length;
         const textFirst = imageIndex % 2 > 0;
         const eager = imageIndex === 0;
-        imageIndex += 1;
         return (
           <section key={`section-${index}`} className={`section ${shaded}`}>
             <div className="container">

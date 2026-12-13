@@ -10,10 +10,8 @@ const LoopVideo = ({ src, title, width, height, className, eager = false }) => {
 
   useEffect(() => {
     if (visible || !ref.current) return;
-    if (typeof IntersectionObserver === "undefined") {
-      setVisible(true);
-      return;
-    }
+    // Every browser that plays these videos has IntersectionObserver (Safari
+    // since iOS 12.2), so there is no fallback: without it the poster stays.
     const observer = new IntersectionObserver(
       (entries) => {
         if (entries.some((entry) => entry.isIntersecting)) {
