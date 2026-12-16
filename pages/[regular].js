@@ -4,6 +4,7 @@ import Contact from "@layouts/Contact";
 import Default from "@layouts/Default";
 import Faq from "@layouts/Faq";
 import About from "@layouts/About";
+import Calculator from "@layouts/Calculator";
 import Pricing from "@layouts/Pricing";
 import { getRegularPage, getSinglePage } from "@lib/contentParser";
 
@@ -32,6 +33,8 @@ const RegularPages = ({ data }) => {
         <Faq data={data} />
       ) : layout === "about" ? (
         <About data={data} />
+      ) : layout === "calculator" ? (
+        <Calculator data={data} />
       ) : (
         <Default data={data} />
       )}
