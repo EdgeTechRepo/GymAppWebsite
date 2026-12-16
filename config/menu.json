@@ -13,6 +13,10 @@
       "url": "/faq"
     },
     {
+      "name": "1RM Calculator",
+      "url": "/one-rep-max-calculator"
+    },
+    {
       "name": "About",
       "url": "/about"
     },
@@ -32,6 +36,10 @@
         {
           "text": "FAQ",
           "url": "/faq"
+        },
+        {
+          "text": "One Rep Max Calculator",
+          "url": "/one-rep-max-calculator"
         }
       ]
     },

@@ -27,7 +27,7 @@ faqs:
   answer: "Yes. Build your own programs, workouts and exercises, with your own sets, reps and weights. New accounts also get [three starter programs](/) (Full Body, Upper Lower and Push Pull Legs) that you can edit or delete."
 
 - title: What progress can I see?
-  answer: "Each exercise has a chart of your max weight, session volume and [estimated one-rep max](/) over time, plus the sets you logged on any past day."
+  answer: "Each exercise has a chart of your max weight, session volume and [estimated one-rep max](/one-rep-max-calculator) over time, plus the sets you logged on any past day."
 
 - title: I reinstalled the app or got a new phone. How do I get my plan back?
   answer: "Sign in with the same Apple or Google account. If your plan doesn't show up, tap Restore Purchases in the app, using the Apple ID you bought it with."

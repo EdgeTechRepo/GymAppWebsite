@@ -53,7 +53,7 @@ sections:
     content: |
       GYM uses the [Epley formula](https://en.wikipedia.org/wiki/One-repetition_maximum): weight × (1 + reps ÷ 30), rounded to the nearest whole number. For example, 100 lb for 5 reps gives an estimated one-rep max of 117 lb.
 
-      Epley and Brzycki are the two formulas used most often. The estimate lets you compare a set of 5 with a set of 8 on the same chart, without testing a true max.
+      Epley and Brzycki are the two formulas used most often. The estimate lets you compare a set of 5 with a set of 8 on the same chart, without testing a true max. To work out yours from any set, try the free [one rep max calculator](/one-rep-max-calculator).
 
   - title: "Who is this weight lifting tracker app for?"
     content: |
