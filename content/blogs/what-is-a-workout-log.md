@@ -1,74 +1,102 @@
 ---
 title: "What Is a Workout Log? What to Write Down and Why"
-description: "A workout log is a record of every set you lift. What to write in one, notebook vs spreadsheet vs app, and how to log a workout on iPhone."
+description: "A workout log is a record of every set you lift. What to write in one, notebook vs spreadsheet vs app, and how to keep one on your iPhone."
 date: 2026-12-15
 author: "Kevin Zhang"
-draft: true
+draft: false
 ---
 
-A workout log is a record of the exercises, sets, reps and weights you do in every workout. It tells you what you lifted last time, so you know what to lift today, and over weeks it shows whether you're getting stronger.
+> **Quick answer:** A workout log is a record of every exercise, set, rep and weight you lift. It tells you what you did last time, and over weeks it shows whether you're getting stronger.
 
-It can be a notebook, a spreadsheet or an app. What matters is that it's accurate and that you keep it every session. Here's what to write down, which format to pick, and how to keep one on an iPhone without it slowing down your workout.
+Your memory makes a terrible workout log. Was it 135 for 8 last Tuesday, or 140 for 6? Was it even Tuesday? A workout log ends the guessing.
+
+It can be a notebook, a spreadsheet or an app. Here's what to write down, which kind to pick, and how to log on your iPhone without keeping the bar waiting.
+
+## What is a workout log?
+
+A workout log is a written record of your training: the exercises, sets, reps and weight from every session. It's how you know what you lifted last time, so you never start from scratch.
+
+It's not the same as your program. **Your program is the plan. Your log is what really happened.** On a good day they match. On a bad day, the log is the only one telling the truth.
+
+Think of it as a receipt for every workout. Nobody frames their receipts. But you're glad you kept one when you need it.
 
 ## What should you write in a workout log?
 
-Write the date, each exercise, and the weight and reps of every set. That's the minimum, and it's enough to track almost any program.
+Write the date, each exercise, and the weight and reps of every set. That's enough to track almost any program.
 
 - **Date.** So you can compare this week with last month.
-- **Exercise.** The same name every time, or your history for that lift splits in two.
-- **Sets, reps and weight.** Every set, not only your best one.
-- **A short note, if something was off.** "Left shoulder tight" or "gym was packed, rushed it" explains a bad day when you look back.
+- **Exercise name.** Use the same name every time. "Bench Press" one week and "Flat Bench" the next splits your history in two.
+- **Weight and reps for each set.** Every set, not just your best one. A set of 8 that turned into a 6 tells you something.
+- **A short note, if something was off.** "Slept 4 hours" explains a lot when you look back three weeks later.
 
-Some lifters also log rest times, how hard each set felt, or bodyweight. Add those only if you'll actually use them. A log you can keep up with beats a detailed one you give up on.
+Some lifters also log rest times, how hard each set felt, or their bodyweight. Add those only if you'll use them. **A short log you keep beats a fancy one you quit.**
+
+Want a layout you can copy? Grab our [free workout log template](/blogs/workout-log-template).
 
 ## Why keep a workout log?
 
-A log answers "what did I do last time?" before you load the bar, and it shows whether your training is working. Without one, you're guessing on both.
+A log tells you what you did last time before you load the bar, and it shows whether your training is working. Without one, you're guessing on both.
 
-Getting stronger depends on doing a bit more over time, which is called [progressive overload](/blogs/how-to-track-progressive-overload). You can only do more than last time if you know exactly what last time was. A log also catches the slow stuff: a lift that hasn't moved in six weeks feels normal day to day, but it's obvious on paper.
+To keep getting stronger over the long run, you need to do a bit more over time. That's called [progressive overload](/blogs/how-to-track-progressive-overload). You can't do more than last time if you don't know what last time was.
 
-[YOUR EXPERIENCE HERE — the skill will not invent this. Suggested: what you used to log in before you built GYM, and what made you stop using it.]
+Tracking does seem to help people move more. A [2020 review of step-count studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC7545847/) found that people who tracked their steps walked about 1,100 more steps a day in the first few months. After that the gain shrank. It was about 460 steps a day at 1 year and about 430 at 3 to 4 years, though the 2-year result was too small to be sure of.
+
+That's walking, not lifting. **We didn't find a study that shows logging your lifts makes you stronger.** A log's job is simpler: it's an honest record you can check.
+
+One more detail from that review: for step counting, fancy trackers and phone apps did no better than a plain old pedometer. Simple worked fine.
 
 ## Is a notebook, spreadsheet or app better for a workout log?
 
-An app is fastest to fill in at the gym and does the math for you. A notebook is the simplest, and a spreadsheet gives you the most control if you don't mind typing.
+An app is fastest at the gym and does the math for you. A notebook is the simplest, and a spreadsheet gives you the most control if you don't mind typing.
 
 | | Notebook | Spreadsheet | Workout log app |
 |---|---|---|---|
-| Logging mid-workout | Write each set by hand | Type each set on your phone | Tap, often with the numbers pre-filled |
-| Seeing last session | Flip back through pages | Scroll or search | A tap away in the exercise's history |
+| Logging a set | Write it by hand | Type it on your phone | Tap it, often pre-filled |
+| Seeing last session | Flip back through pages | Scroll or search | A tap away |
 | Progress charts | Draw them yourself | Build them yourself | Made for you |
-| If you lose it | Your history is gone | Safe if it's in the cloud | Safe if the app backs up |
-| Cost | A few dollars | Usually free | Free to paid, depending on the app |
+| If you lose it | Your history is gone | Safe if it's saved online | Safe if the app backs up |
+| Cost | A notebook and a pen | A spreadsheet app | Free to paid, by app |
 
-If you already use a spreadsheet and enjoy building it, keep it. If logging is the part of your workout you dread, an app is where you'll save the most time.
+Notebooks never run out of battery. They do get sweaty.
+
+**If you love your spreadsheet, keep it.** If logging is the part of your workout you dread, an app is where you'll save the most time.
 
 ## How do you log a workout on iPhone?
 
-The quickest way is a workout log app that knows your program, so you tap each set instead of typing it. The Notes app works too, but you'll type every set and work out progress by hand.
+The quickest way is a workout log app that knows your program, so you tap each set instead of typing it. Notes or a spreadsheet works too, but you'll type every set.
 
-In [GYM: Progress Tracker](/), it looks like this:
+We compare five ways in our guide to [logging workouts on iPhone](/blogs/how-to-log-workouts-on-iphone). In [GYM: Progress Tracker](/), it goes like this:
 
-1. **Build your program once.** Add your workouts and exercises with their sets, reps and weights. Or start from one of three starter programs: Full Body, Upper Lower or Push Pull Legs.
-2. **Open today's workout.** Each set already shows the weight and reps you planned.
-3. **Tap a set to log it.** One tap marks it done at the planned reps. If you got fewer reps or changed the weight, tap the set again and adjust it.
-4. **Check your history.** Each exercise has charts of max weight, session volume and estimated one-rep max, plus the sets you logged on any past day.
+1. **Build your program once.** Add your workouts and exercises with their sets, reps and weights. New accounts also get three starter programs: Full Body, Upper Lower and Push Pull Legs.
+2. **Open a workout.** Each set already shows its planned reps and weight.
+3. **Tap a set to log it.** One tap marks it done at the planned reps. Got fewer reps? Tap the logged set again and spin the wheel to fix it.
+4. **Change the plan when you need to.** If you change a set's goal reps or weight while you log, your next session starts from the new numbers.
+5. **Check your History.** Each strength exercise has a chart with three tabs: Max Weight, Session Volume and Max 1RM. That last one is your [estimated one rep max](/blogs/estimated-one-rep-max), about the most you could lift for one rep.
 
-When you change a set's weight or reps mid-workout, the change is saved to your program, so next session starts from the new numbers.
+In our founder's words:
+
+> "I've been lifting for 10 years, and I built GYM: Progress Tracker to log my own training: build a program once, tap through your sets at the gym, and see each lift's progress on a chart."
 
 ## What's the difference between a workout log and a workout journal?
 
-A workout log records numbers: exercises, sets, reps and weight. A workout journal usually adds more writing, like how you felt, sleep or what you ate.
+A workout log records numbers: exercises, sets, reps and weight. A workout journal usually adds more writing, like how you felt, how you slept or what you ate.
 
-Most people use the words for the same thing. If you're deciding what to keep, start with the numbers. They're what show progress, and you can add notes when something is worth remembering.
+Lots of people use the two words for the same thing. If you're deciding what to keep, **start with the numbers.** They're what show progress.
 
-## What makes a good workout log app?
+Then add a line when something is worth remembering, like a cranky knee or a new best. Leg day doesn't need a diary entry. One line will do.
 
-A good workout log app makes logging a set faster than writing it down, and shows your progress without extra work. Anything else is optional.
+## What makes a good workout log?
 
-Look for numbers that are pre-filled from your plan, progress charts for each exercise, a history that stays with the exercise when you change programs, and a backup so a new phone doesn't wipe your training. Then check what it adds on top (social feeds, coaching, rest timers) and decide whether you want it. If you're comparing the popular ones, here's [how GYM, Strong and Hevy compare](/blogs/best-workout-tracker-app-iphone), including where GYM falls short.
+A good workout log is one you'll keep every single session. **It should be faster to fill in than it is to skip.**
 
-GYM is built for lifters who already follow a program: you know your program, it just makes logging it fast. It's free to download for iPhone, and the Annual plan starts with a [1-week free trial](/pricing).
+Check yours against this list:
+
+- The same exercise names every time.
+- Every set, not just the best one.
+- Last session is easy to see before you start.
+- It's backed up, so a lost phone or a spilled shake doesn't wipe out months of work.
+
+If an app sounds easier, GYM is free to download for iPhone, and the Annual plan starts with a [1-week free trial](/pricing). Or grab a notebook and a pen that isn't missing.
 
 ---
 
