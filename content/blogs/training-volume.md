@@ -18,7 +18,7 @@ The math is easy. The research on doing more is messier than gym talk suggests.
 
 [Wikipedia's strength training page](https://en.wikipedia.org/wiki/Strength_training) puts it the same way: volume is commonly defined as sets × reps × load. You move a weight for some reps, rest, and repeat for some sets. Multiply those together and you have your volume.
 
-The [American College of Sports Medicine's 2009 position stand](https://sfu.ca/~ryand/kin343/ACSMresistance.pdf) says the same thing in longer words. The ACSM is a sports medicine and exercise science group. It's all the reps in a session, times the weight you used.
+The [American College of Sports Medicine's 2009 position stand](https://sfu.ca/~ryand/kin343/ACSMresistance.pdf) says the same thing in longer words: all the reps in a session, times the weight you used. The ACSM is a sports medicine and exercise science group.
 
 ## How do you calculate training volume?
 
@@ -50,7 +50,7 @@ That's **425 lb more work** on the same lift. Session volume is one of three num
 
 ## Why do studies count sets instead of pounds?
 
-**Studies on muscle growth often count sets per muscle group per week, not pounds.** Pounds swing a lot from one exercise to the next, so a set count is easier to compare.
+**Studies on muscle growth often count sets per muscle group per week, not pounds.** Pounds swing a lot from one exercise to the next. A set count doesn't.
 
 A set of leg press and a set of curls both count as one set, even though the pounds are worlds apart.
 
@@ -63,11 +63,11 @@ Same sets, same reps, six times the pounds. Comparing those totals tells you mor
 
 Studies often use a different count. The meta-analysis below counted sets per muscle group in each session. Then it multiplied by sessions per week. If you do 4 sets of bench on Monday and 4 on Thursday, that's 8 weekly sets for your chest.
 
-The [American College of Sports Medicine's 2026 position stand](https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/) looks at the weekly total of pounds lifted. It calls that total likely the fullest picture of training "dose" (how much training you really got). But it notes that the research reviews rarely used it.
+The [American College of Sports Medicine's 2026 position stand](https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/) mentions the weekly total of pounds lifted. It says that total would likely be the fullest picture of training "dose" (how much training you really got). But it notes that the research reviews rarely used it.
 
 ## Does more volume build more muscle?
 
-**Research says more weekly sets tend to mean more muscle growth, up to a point.** ACSM's 2026 review puts the point where the extra gains get smaller at about 18 to 20 weekly sets.
+**Research says more weekly sets tend to mean more muscle growth, up to a point.** A study cited in ACSM's 2026 review puts the point where the extra gains get smaller at about 18 to 20 weekly sets.
 
 A 2016 [meta-analysis by Schoenfeld, Ogborn and Krieger](https://doi.org/10.1080/02640414.2016.1210197) looked at exactly this. A meta-analysis is a study that pools the results of other studies. This one combined 15 studies.
 
@@ -78,11 +78,11 @@ What it found (the last three numbers were only a trend):
 - Groups doing **5 to 9 sets** grew 6.6%.
 - Groups doing **10 or more sets per muscle group a week** grew 9.8%.
 
-That's the **catch**: the result didn't pass the usual test for "this isn't just chance." So "10 sets beats 5" isn't a settled fact from this paper.
+That's the **catch**: the three-group split didn't pass the usual test for "this isn't just chance." So "10 sets beats 5" isn't a settled fact from this paper.
 
 The ACSM's 2026 stand points the same way. It says muscle growth was better with higher volumes of 10 or more sets a week. It also says the gains level off. For strength, that's past about 2 to 3 sets per exercise.
 
-Past that point, each extra set still buys something, just less of it.
+Past that point, extra sets may still help, just less.
 
 ## Should you just keep adding volume?
 
