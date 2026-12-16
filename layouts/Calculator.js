@@ -30,6 +30,11 @@ const Calculator = ({ data }) => {
         isAccessibleForFree: true,
         offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
         publisher: { "@id": `${base_url}/#organization` },
+        author: {
+          "@type": "Person",
+          name: config.metadata.meta_author,
+          url: `${base_url}/about`,
+        },
       },
       {
         "@type": "BreadcrumbList",
