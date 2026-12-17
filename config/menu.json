@@ -17,6 +17,10 @@
       "url": "/one-rep-max-calculator"
     },
     {
+      "name": "Blog",
+      "url": "/blogs"
+    },
+    {
       "name": "About",
       "url": "/about"
     },
@@ -49,6 +53,10 @@
         {
           "text": "About",
           "url": "/about"
+        },
+        {
+          "text": "Blog",
+          "url": "/blogs"
         },
         {
           "text": "Contact",
