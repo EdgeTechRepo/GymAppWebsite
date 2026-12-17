@@ -78,7 +78,7 @@ GYM has no free plan, no Apple Watch app, no rest timer and no social feed. It a
 
 - **No free plan.** It's free to download, but [tracking needs a plan](/faq). The Annual plan starts with a 1-week free trial.
 - **It costs more.** [GYM's Annual plan](/pricing) is $39.99 a year. Strong lists $29.99 and Hevy lists $23.99.
-- **No coaching.** It won't tell you how to train. You bring the program.
+- **No coaching.** You bring the program, and GYM tracks it fast.
 - **No CSV export or import.** You can't send your history out as a CSV file or bring one in from another app.
 - **No Android.** GYM is built for iPhone. There's no Android version yet.
 - **It's small.** GYM has [19 ratings on the App Store](https://apps.apple.com/us/app/strength-log-by-gym/id1661838502). Strong and Hevy have 109K each.

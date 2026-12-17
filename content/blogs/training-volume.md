@@ -92,7 +92,7 @@ A high number can come from heavy, hard sets. It can also come from piling on ea
 
 That's why volume works best next to your other numbers. If your volume goes up and your top weight goes up too, you're getting more done. If volume climbs while every set feels harder and your weights stall, that's worth a look with your program.
 
-We're lifters who build software, not coaches. We'll help you count it. Your program decides how much of it to do.
+You don't need an app to tell you how much to do. Your program decides that. We just help you count it.
 
 ## How do you track session volume over time?
 

@@ -86,7 +86,7 @@ A chart makes this easy, because one dip shows up as one dip. In a notebook, you
 
 If the plateau is real, that's a training call for you and your program. We build the log, not the plan. As GYM's founder puts it:
 
-> "I'm not a coach, and the app won't tell you how to train. It keeps an accurate record of what you lifted, so you can decide what to do next."
+> "You don't need an app telling you how to lift or which program to run. GYM tracks every set fast and keeps an accurate record, so you can decide what to do next."
 
 The log's job is to show you exactly when progress stopped, and what you were doing when it did.
 

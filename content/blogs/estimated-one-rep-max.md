@@ -104,9 +104,9 @@ How it works in GYM:
 
 One honest note: our free calculator works a little differently. It takes the average of three formulas: Brzycki, Epley and Lombardi. The app's chart uses Epley only. Just don't compare a number from one with a number from the other.
 
-GYM won't tell you what to lift next. As our founder puts it:
+You decide what to lift next. As our founder puts it:
 
-> "I'm not a coach, and the app won't tell you how to train. It keeps an accurate record of what you lifted, so you can decide what to do next."
+> "You don't need an app telling you how to lift or which program to run. GYM tracks every set fast and keeps an accurate record, so you can decide what to do next."
 
 GYM is free to download for iPhone, and the Annual plan starts with a [1-week free trial](/pricing).
 
