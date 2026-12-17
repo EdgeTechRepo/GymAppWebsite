@@ -49,6 +49,77 @@
   }
 }
 
+// blog post body: reading-first typography on top of .content
+.post-content {
+  @apply text-[17px] leading-[1.75] text-[#374151];
+
+  p,
+  li {
+    @apply text-[#374151];
+  }
+
+  strong {
+    @apply text-dark;
+  }
+
+  h2 {
+    @apply mb-3 mt-12 scroll-mt-8 text-[1.5rem] leading-snug text-dark md:text-[1.75rem];
+  }
+
+  h3 {
+    @apply mb-2 mt-8 scroll-mt-8 text-[1.25rem] text-dark;
+  }
+
+  a {
+    @apply font-normal text-primary-dark underline decoration-primary/50 underline-offset-[3px];
+    &:hover {
+      @apply decoration-primary-dark;
+    }
+  }
+
+  // the post's opening "Quick answer" blockquote: a takeaway box, not a quote
+  > blockquote:first-child {
+    @apply mb-10 mt-0 rounded-xl border-l-4 border-primary bg-theme-light px-6 py-5 font-normal not-italic;
+    p {
+      @apply my-0 text-[17px] text-dark;
+      &::before,
+      &::after {
+        content: none;
+      }
+    }
+  }
+
+  // other blockquotes (founder quotes): a calm pull quote
+  > blockquote:not(:first-child) {
+    @apply my-8 border-l-4 border-primary pl-5 font-normal italic;
+    p {
+      @apply text-dark;
+    }
+  }
+
+  // tables scroll sideways on phones instead of squashing
+  table {
+    @apply my-8 block w-full overflow-x-auto rounded-lg border border-border text-[15px] md:table;
+  }
+  thead {
+    @apply bg-theme-light;
+  }
+  th {
+    @apply whitespace-nowrap px-4 py-3 text-left font-bold text-dark;
+  }
+  td {
+    @apply border-t border-border px-4 py-3 align-top;
+  }
+
+  // the closing author bio (the paragraph after the last ---) as a card
+  hr:has(+ p:last-child) {
+    @apply hidden;
+  }
+  > p:last-child {
+    @apply mt-14 rounded-xl border border-border bg-theme-light px-6 py-5 text-[15px] leading-relaxed;
+  }
+}
+
 //feature card
 .feature-card {
   @apply transition-all duration-200 ease-in-out hover:shadow;

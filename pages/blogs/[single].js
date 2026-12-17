@@ -2,10 +2,11 @@ import config from "@config/config.json";
 import PostSingle from "@layouts/PostSingle";
 import { getSinglePage } from "@lib/contentParser";
 import { parseMDX } from "@lib/utils/mdxParser";
+import { relatedPosts } from "@lib/utils/postMeta";
 const { blog_folder } = config.settings;
 
 // post single layout
-const Article = ({ post, authors, mdxContent, slug }) => {
+const Article = ({ post, authors, mdxContent, slug, related }) => {
   const { frontmatter, content } = post[0];
 
   return (
@@ -15,6 +16,7 @@ const Article = ({ post, authors, mdxContent, slug }) => {
       mdxContent={mdxContent}
       authors={authors}
       slug={slug}
+      related={related}
     />
   );
 };
@@ -46,6 +48,7 @@ export const getStaticProps = async ({ params }) => {
       post: post,
       mdxContent: mdxContent,
       slug: single,
+      related: relatedPosts(posts, post[0]),
     },
   };
 };

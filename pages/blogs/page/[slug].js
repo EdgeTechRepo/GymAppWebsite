@@ -20,7 +20,12 @@ const BlogPagination = ({ postIndex, posts, currentPage, pagination }) => {
     <Base title={title} description={description} noindex={noindex}>
       <section className="section">
         <div className="container">
-          {markdownify(title, "h1", "h1 text-center font-normal text-[56px]")}
+          <div className="mx-auto max-w-[1100px]">
+            {markdownify(title, "h1", "text-[2rem] font-bold leading-tight text-dark md:text-[2.75rem]")}
+            {description && (
+              <p className="mt-3 max-w-[720px] text-lg leading-relaxed text-[#4b5563]">{description}</p>
+            )}
+          </div>
           <Posts posts={currentPosts} />
           <Pagination
             section={blog_folder}

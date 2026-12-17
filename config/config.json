@@ -12,7 +12,7 @@
     "apple": "https://apps.apple.com/us/app/strength-log-by-gym/id1661838502"
   },
   "settings": {
-    "pagination": 4,
+    "pagination": 12,
     "summary_length": 200,
     "blog_folder": "blogs"
   },
