@@ -92,7 +92,7 @@ Pick a fuller app if you want a rest timer, an Apple Watch app, friends to follo
 
 Hevy, for example, lets you [follow friends and see their workouts in your feed](https://apps.apple.com/us/app/hevy-workout-tracker-gym-log/id1458862350). If seeing your friends lift keeps you showing up, that counts for a lot.
 
-Not sure which app has what? Our [GYM vs Strong vs Hevy comparison](/blogs/best-workout-tracker-app-iphone) lays it out, including where GYM falls short.
+Not sure which app has what? Our [guide to choosing a weightlifting app](/blogs/how-to-choose-a-weightlifting-app) lays it out, including where GYM falls short.
 
 But if you know your program and just want logging to be fast, a simple app does the job. GYM is free to download for iPhone, and the Annual plan starts with a [1-week free trial](/pricing).
 

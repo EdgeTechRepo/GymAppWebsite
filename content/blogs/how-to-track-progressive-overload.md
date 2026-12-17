@@ -102,7 +102,7 @@ The log's job is to show you exactly when progress stopped, and what you were do
 
 That history follows the exercise name, so it stays with the lift when you switch programs, as long as the name stays the same.
 
-GYM won't tell you when to add weight. That's your program's job. If you're still comparing apps, see [how GYM, Strong and Hevy stack up](/blogs/best-workout-tracker-app-iphone).
+GYM won't tell you when to add weight. That's your program's job. If you're still comparing apps, these [7 questions for choosing a lifting app](/blogs/how-to-choose-a-weightlifting-app) can help.
 
 GYM is free to download for iPhone, and the Annual plan starts with a [1-week free trial](/pricing).
 

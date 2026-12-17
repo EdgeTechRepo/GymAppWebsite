@@ -108,7 +108,7 @@ Then think about your next phone. If you might switch to Android, pick an app th
 
 Our homepage says it plainly: "I built GYM because I wanted an app that just tracks my workout." Every feature has to earn its spot by making logging faster or your progress clearer. If it doesn't, we don't build it.
 
-Still deciding between the big names? We compared them side by side in [GYM vs Strong vs Hevy](/blogs/best-workout-tracker-app-iphone). GYM is free to download for iPhone, and the Annual plan starts with a [1-week free trial](/pricing). That way, you can count the taps yourself.
+GYM is free to download for iPhone, and the Annual plan starts with a [1-week free trial](/pricing). That way, you can count the taps yourself.
 
 ---
 

@@ -93,7 +93,7 @@ Here's how it works in [GYM: Progress Tracker](/), our workout log for iPhone:
 - **Your plan keeps up.** Change a weight mid-workout, and the next session starts from the new number.
 - **See your progress.** Each strength exercise's History chart shows max weight, session volume and estimated one-rep max. That's the [most you could likely lift for one rep](https://en.wikipedia.org/wiki/One-repetition_maximum), worked out from your sets. (To estimate a single lift on the web, try our free [one-rep max calculator](/one-rep-max-calculator).)
 
-GYM won't tell you how to train, and it has no Apple Watch app. If you're weighing other apps, see [how GYM, Strong and Hevy compare](/blogs/best-workout-tracker-app-iphone).
+GYM won't tell you how to train, and it has no Apple Watch app. If you're weighing other apps, see [how to choose a weightlifting app](/blogs/how-to-choose-a-weightlifting-app).
 
 ## Which way should you pick?
 

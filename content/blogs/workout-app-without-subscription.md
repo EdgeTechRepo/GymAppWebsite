@@ -84,7 +84,7 @@ You don't have to subscribe to GYM. **Lifetime is $119.99, once, with no renewal
 
 All three plans open up the same app: Monthly at $4.99, Annual at $39.99 and Lifetime at $119.99. There are no extra features to buy later. See [what each plan includes](/pricing), or read the [FAQ on cancelling and refunds](/faq).
 
-It's built for lifters who already follow a program. Your planned weight and reps are filled in, so logging a set takes one tap. Still comparing? Here's [how GYM, Strong and Hevy compare](/blogs/best-workout-tracker-app-iphone), or why a [simple workout log app](/blogs/simple-workout-log-app) can beat a busy one.
+It's built for lifters who already follow a program. Your planned weight and reps are filled in, so logging a set takes one tap. Still comparing? Here's [how to choose a weightlifting app](/blogs/how-to-choose-a-weightlifting-app), or why a [simple workout log app](/blogs/simple-workout-log-app) can beat a busy one.
 
 ## How do you cancel a workout app subscription on iPhone?
 
