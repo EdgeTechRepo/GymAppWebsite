@@ -73,7 +73,7 @@ GYM skips the social side. There's no one to follow and nothing to post.
 
 A list tells you what you did on Tuesday. A chart tells you whether your bench has gone up since summer. That's the question you really care about.
 
-[Strong](https://apps.apple.com/us/app/strong-workout-tracker-gym-log/id464254577) shows "graphs for Volume and 1RM Progression". In GYM, every strength exercise has a chart with three numbers: max weight, session volume and estimated one-rep max. That last one is the most you could lift once, worked out from your sets. Want to know what those numbers mean? Read our guide to the [estimated one-rep max](/blogs/estimated-one-rep-max).
+[Strong](https://apps.apple.com/us/app/strong-workout-tracker-gym-log/id464254577) shows "graphs for Volume and 1RM Progression". In GYM, every strength exercise has a chart with three numbers: max weight, session volume and estimated one-rep max. That last one is [the most you could lift once](https://en.wikipedia.org/wiki/One-repetition_maximum), worked out from your sets. Want to know what those numbers mean? Read our guide to the [estimated one-rep max](/blogs/estimated-one-rep-max).
 
 ## 7. What happens to your data if you switch phones or apps?
 
@@ -96,7 +96,7 @@ Then think about your next phone. If you might switch to Android, pick an app th
 | A program to follow | Hevy, Boostcamp, JEFIT | Hevy Trainer (Pro), 14,000+ free Boostcamp programs, JEFIT's AI Coach (Elite) |
 | Free with no ads | Hevy, Boostcamp | Both say no ads on the App Store |
 | To pay once | GymGoal Pro, Hevy, Strong, GYM | GymGoal Pro is $8.99 up front. Lifetime: Hevy $74.99, [Strong](https://apps.apple.com/us/app/strong-workout-tracker-gym-log/id464254577) $79.99 or $99.99 (both listed), GYM $119.99 |
-| Apple Watch logging | Strong, Hevy, JEFIT, Boostcamp, GymGoal Pro | All list watch support |
+| An Apple Watch app | Strong, Hevy, JEFIT, Boostcamp, GymGoal Pro | All list watch support |
 | A rest timer | Strong, Hevy | Both list built-in rest timers |
 | A social feed | Hevy | Follow friends and see their workouts |
 | CSV export | Strong | Exports all your data as CSV |

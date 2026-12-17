@@ -10,7 +10,7 @@ draft: false
 
 Nobody wants another monthly bill just to count reps. So here are your real choices on iPhone. The prices come from each app's US App Store page, checked on December 15, 2026.
 
-One thing up front: we make GYM: Progress Tracker, and it isn't free. It does have a one-time Lifetime plan, and we'll show you how it stacks up.
+One thing up front: we make GYM: Progress Tracker, and it's free to download, but tracking needs a plan. It does have a one-time Lifetime plan, and we'll show you how it stacks up.
 
 ## What are your options if you hate subscriptions?
 
@@ -44,7 +44,7 @@ Hevy, Strong and GYM all sell a one-time lifetime plan. **You pay once and skip 
 
 Strong's page lists two "Forever" prices, $79.99 and $99.99, and doesn't say which one you'll get. Its yearly price is fuzzy too: the description says $29.99 a year, while the purchase list also shows $23.99. That's why its range is so wide.
 
-Think of a lifetime plan as buying the barbell instead of renting it. Not every big app sells one, though. [JEFIT's listing](https://apps.apple.com/us/app/id449810000) shows Elite plans by the month and the year, but nothing one-time.
+Think of a lifetime plan as buying the barbell instead of renting it. Not every big app sells one, though. [JEFIT's listing](https://apps.apple.com/us/app/id449810000) shows Elite plans by the month and the year, but no lifetime plan.
 
 ## Is a lifetime plan worth it?
 

@@ -68,7 +68,7 @@ A [2006 study by Reynolds and colleagues](https://www.unm.edu/~rrobergs/478RMStr
 - Every formula they tested was less accurate from 10 reps than from 5.
 - The authors say to use no more than 10 reps.
 
-A few limits to keep in mind. The study only tested two exercises. And in that study, people kept lifting until they couldn't finish another rep. If your set ended with reps left in the tank, your estimate may come out lower than your real max.
+A few limits to keep in mind. The study only tested two exercises. And in that study, people kept lifting until they couldn't finish another rep. If your set ended with reps left in the tank, the formula gets fewer reps than you could do, so it gives a lower number.
 
 Also, most formulas are made for experienced lifters, Wikipedia says. If you're newer, your real max may be much lower.
 
@@ -102,7 +102,7 @@ How it works in GYM:
 - The same chart has two more tabs: Max Weight and Session Volume. (Here's [what training volume means](/blogs/training-volume).)
 - It shows up to 30 sessions at a time, and you can page back for more.
 
-One honest note: our free calculator works a little differently. It takes the average of three formulas: Brzycki, Epley and Lombardi. The app's chart uses Epley only. Both are fine. Just don't compare a number from one with a number from the other.
+One honest note: our free calculator works a little differently. It takes the average of three formulas: Brzycki, Epley and Lombardi. The app's chart uses Epley only. Just don't compare a number from one with a number from the other.
 
 GYM won't tell you what to lift next. As our founder puts it:
 

@@ -8,7 +8,7 @@ draft: false
 
 > **Quick answer:** A simple workout log app lets you log a set in one tap, fills in the numbers from your plan, and shows each lift's progress on a chart. It skips the extras, so nothing sits between you and your next set.
 
-"Simple" is on a lot of app pages. But simple to look at isn't the same as simple to use with chalky hands and 90 seconds of rest.
+An app can look simple and still be slow to use with chalky hands and 90 seconds of rest.
 
 If you already follow a program and don't want coaching, here's what a simple workout log app should really do. Five signs, plus an honest look at what you give up.
 
@@ -42,11 +42,11 @@ Say your plan says 135 lb, and you bump it to 140 mid-workout. GYM saves **that 
 
 Yes. It should take one screen, not a spreadsheet and a calculator on the bench. Pick an exercise and see how it's trending.
 
-GYM gives every exercise a History screen. Its chart shows three numbers, one tap apart:
+GYM gives every strength exercise a History screen. Its chart shows three numbers, one tap apart:
 
 - **Max weight:** the heaviest weight you lifted that day.
 - **Session volume:** weight times reps for each set, added up. So 3 sets of 8 at 135 lb is 135 × 8 × 3 = 3,240 lb. (Our guide to [training volume](/blogs/training-volume) explains more.)
-- **Estimated one-rep max:** the most you could likely lift once, worked out from your sets. See [what an estimated one-rep max means](/blogs/estimated-one-rep-max).
+- **Estimated one-rep max:** [the most you could likely lift once](https://en.wikipedia.org/wiki/One-repetition_maximum), worked out from your sets. See [what an estimated one-rep max means](/blogs/estimated-one-rep-max).
 
 The history follows the exercise name. So if "Bench Press" shows up in a new program, its old days come along.
 
@@ -70,13 +70,13 @@ The big difference is how much work each set takes. **Typing costs you effort on
 | Log a set as planned | Type the weight and reps | One tap |
 | Get fewer reps than planned | Fix the number by hand | Tap the logged set, spin the wheel |
 | Add 5 lb for next week | Remember to write it down | Change it once, the plan keeps it |
-| Check your progress | Scroll back and do the math | Open the exercise's charts |
+| Check your progress | Scroll back and do the math | Open the exercise's chart |
 
 ## Is a simple workout log enough to make progress?
 
 Yes, if your program is doing its job. A simple workout log records what you lifted, so you can follow your plan and see if it's working.
 
-**Your program does the thinking. The log keeps the score.** That's how we see it, too: GYM keeps an accurate record of what you lifted, so you can decide what to do next. Progressive overload means adding a little weight or reps over time. To see which numbers show it, read [how to track progressive overload](/blogs/how-to-track-progressive-overload).
+**Your program does the thinking. The log keeps the score.** That's how we see it, too: GYM keeps an accurate record of what you lifted, so you can decide what to do next. Progressive overload means [slowly doing more over time](https://en.wikipedia.org/wiki/Progressive_overload), like adding a little weight or reps. To see which numbers show it, read [how to track progressive overload](/blogs/how-to-track-progressive-overload).
 
 ## What do you give up with a simple app?
 

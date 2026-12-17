@@ -28,7 +28,7 @@ Wikipedia lists four ways to make the work grow: [volume, intensity, frequency o
 
 ## Do you need progressive overload to get results?
 
-**No for the benefits, yes for long-term progress.** The latest expert guide says lifting helps even without it. Adding more is likely only needed if you want to keep improving over the long run.
+**No for the benefits, probably yes for long-term progress.** The latest expert guide says lifting helps even without it. Adding more is likely only needed if you want to keep improving over the long run.
 
 That guide is the [2026 position stand from the American College of Sports Medicine](https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/) (ACSM). It's a review of the research by exercise scientists. It calls progressive overload fundamental to how training is planned, and it still recommends progressive training. But it also says progression isn't needed to get benefits at all.
 
@@ -82,7 +82,7 @@ A chart makes this easy, because one dip shows up as one dip. In a notebook, you
 
 ## What if your numbers stop going up?
 
-**Check your log before you change anything.** A flat line for weeks is a real plateau, but a flat line from unlogged sessions or renamed exercises is just a logging problem.
+**Check your log before you change anything.** A flat line for weeks is a real plateau, but a flat line from unlogged sessions or a lift logged under two names is just a logging problem.
 
 If the plateau is real, that's a training call for you and your program. We build the log, not the plan. As GYM's founder puts it:
 

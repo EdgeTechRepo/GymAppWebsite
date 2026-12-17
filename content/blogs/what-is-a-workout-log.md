@@ -37,13 +37,13 @@ Want a layout you can copy? Grab our [free workout log template](/blogs/workout-
 
 A log tells you what you did last time before you load the bar, and it shows whether your training is working. Without one, you're guessing on both.
 
-To keep getting stronger over the long run, you need to do a bit more over time. That's called [progressive overload](/blogs/how-to-track-progressive-overload). You can't do more than last time if you don't know what last time was.
+To keep getting stronger over the long run, you need to [do a bit more over time](https://en.wikipedia.org/wiki/Progressive_overload). That's called [progressive overload](/blogs/how-to-track-progressive-overload). You can't do more than last time if you don't know what last time was.
 
 Tracking does seem to help people move more. A [2020 review of step-count studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC7545847/) found that people who tracked their steps walked about 1,100 more steps a day in the first few months. After that the gain shrank. It was about 460 steps a day at 1 year and about 430 at 3 to 4 years, though the 2-year result was too small to be sure of.
 
 That's walking, not lifting. **We didn't find a study that shows logging your lifts makes you stronger.** A log's job is simpler: it's an honest record you can check.
 
-One more detail from that review: for step counting, fancy trackers and phone apps did no better than a plain old pedometer. Simple worked fine.
+One more detail from that review: for step counting, the review found no sign that fancy trackers or phone apps beat a plain old pedometer (a simple step counter). Simple worked fine.
 
 ## Is a notebook, spreadsheet or app better for a workout log?
 
@@ -53,7 +53,7 @@ An app is fastest at the gym and does the math for you. A notebook is the simple
 |---|---|---|---|
 | Logging a set | Write it by hand | Type it on your phone | Tap it, often pre-filled |
 | Seeing last session | Flip back through pages | Scroll or search | A tap away |
-| Progress charts | Draw them yourself | Build them yourself | Made for you |
+| Progress charts | Draw them yourself | [Build them yourself](https://support.apple.com/guide/numbers-iphone/add-column-bar-line-area-pie-donut-radar-tan727160fa/ios) | Usually made for you |
 | If you lose it | Your history is gone | Safe if it's saved online | Safe if the app backs up |
 | Cost | A notebook and a pen | A spreadsheet app | Free to paid, by app |
 
@@ -71,7 +71,7 @@ We compare five ways in our guide to [logging workouts on iPhone](/blogs/how-to-
 2. **Open a workout.** Each set already shows its planned reps and weight.
 3. **Tap a set to log it.** One tap marks it done at the planned reps. Got fewer reps? Tap the logged set again and spin the wheel to fix it.
 4. **Change the plan when you need to.** If you change a set's goal reps or weight while you log, your next session starts from the new numbers.
-5. **Check your History.** Each strength exercise has a chart with three tabs: Max Weight, Session Volume and Max 1RM. That last one is your [estimated one rep max](/blogs/estimated-one-rep-max), about the most you could lift for one rep.
+5. **Check your History.** Each strength exercise has a chart with three tabs: Max Weight, Session Volume and Max 1RM. That last one is your [estimated one rep max](/blogs/estimated-one-rep-max), [about the most you could lift for one rep](https://en.wikipedia.org/wiki/One-repetition_maximum).
 
 In our founder's words:
 

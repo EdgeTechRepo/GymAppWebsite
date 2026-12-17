@@ -86,7 +86,7 @@ On a small screen, six columns can feel cramped. You can drop the Notes and Set 
 
 **Flip back to the same workout a few weeks ago and compare the numbers.** If the weight or reps went up, you're getting stronger.
 
-Say the bench was 135 lb for 8, 8, 8 and 7 today. If a few weeks later you hit 8 on all four sets, that's progress you can see. Doing a bit more over time is called progressive overload. We wrote a whole guide on [how to track progressive overload](/blogs/how-to-track-progressive-overload).
+Say the bench was 135 lb for 8, 8, 8 and 7 today. If a few weeks later you hit 8 on all four sets, that's progress you can see. Doing a bit more over time is called [progressive overload](https://en.wikipedia.org/wiki/Progressive_overload). We wrote a whole guide on [how to track progressive overload](/blogs/how-to-track-progressive-overload).
 
 You can also add up the work. Weight times reps for each set, added together, is your [volume](https://en.wikipedia.org/wiki/Strength_training). For today's bench, that's 135 × 31 reps = 4,185 lb. See [how to calculate training volume](/blogs/training-volume) for more on that.
 
@@ -94,9 +94,9 @@ You can also add up the work. Weight times reps for each set, added together, is
 
 **When the math and the flipping start to take longer than the lifting.** A template is great until you want charts or have months of pages to search.
 
-Paper can't draw a chart for you. A spreadsheet can, but you build it yourself and type every set with sweaty thumbs. And if the notebook gets lost, so does your history.
+Paper can't draw a chart for you. A spreadsheet app like [Numbers can](https://support.apple.com/guide/numbers-iphone/add-column-bar-line-area-pie-donut-radar-tan727160fa/ios), but you build it yourself and type every set with sweaty thumbs. And if the notebook gets lost, so does your history.
 
-That's the gap a [simple workout log app](/blogs/simple-workout-log-app) fills. In GYM, you build your program once. Each set shows its planned weight and reps, and **one tap logs it**. If you change a set's goal reps or weight while you log, the next session starts from the new numbers. Every strength exercise gets a History chart with three numbers: max weight, session volume and estimated one-rep max. That last one is about the most you could lift for one rep, worked out from your sets. You never add up a column again.
+That's the gap a [simple workout log app](/blogs/simple-workout-log-app) fills. In GYM, you build your program once. Each set shows its planned weight and reps, and **one tap logs it**. If you change a set's goal reps or weight while you log, the next session starts from the new numbers. Every strength exercise gets a History chart with three numbers: max weight, session volume and estimated one-rep max. That last one is about the [most you could lift for one rep](https://en.wikipedia.org/wiki/One-repetition_maximum), worked out from your sets. You never add up a column again.
 
 Think of it as the template that fills itself in. GYM is free to download for iPhone, and the Annual plan starts with a [1-week free trial](/pricing). Or keep the template. Either way, write every set down.
 

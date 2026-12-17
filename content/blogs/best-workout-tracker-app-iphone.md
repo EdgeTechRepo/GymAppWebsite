@@ -52,9 +52,9 @@ It works on iPhone, iPad and Apple Watch. It can send your workouts to Apple Hea
 
 ## Who is Strong best for?
 
-Strong is the toolbox app, on the phone and on the wrist. It has a rest timer that counts down on its own, plus plate and warm-up calculators. Its body weight tracker works with Apple Health.
+Strong is the toolbox app, on the phone and on the wrist. It has a rest timer that counts down on its own, plus plate and warm-up calculators. It also works with Apple Health.
 
-The [free version of Strong](https://apps.apple.com/us/app/strong-workout-tracker-gym-log/id464254577) saves unlimited workouts but stops you at 3 custom routines. Strong PRO is $4.99 a month or $29.99 a year. Strong charts your volume and your 1RM progress, and you can export all your data as a CSV file. [Strong's website](https://www.strong.app/) says it runs on iPhone, Android and Apple Watch.
+The [free version of Strong](https://apps.apple.com/us/app/strong-workout-tracker-gym-log/id464254577) saves unlimited workouts but stops you at 3 custom routines. Strong PRO is $4.99 a month or $29.99 a year. Strong charts your volume and your 1RM (one-rep max) progress, and you can export all your data as a CSV file. [Strong's website](https://www.strong.app/) says it runs on iPhone, Android and Apple Watch.
 
 Fun math: a Push Pull Legs split is three routines. **That's exactly Strong's free limit.** Add a fourth routine (hello, arm day) and you'll need PRO.
 
@@ -66,7 +66,7 @@ Here's a set in GYM. Your bench shows 8 reps at 135 lb. You lift. You tap. Done,
 
 You build your own programs. **Quick Fill** saves typing: type 4 sets and 8 reps, and it fills in "8 8 8 8" for you. Or start from one of three starter programs: Full Body, Upper Lower or Push Pull Legs.
 
-Each strength exercise has a History chart. It tracks max weight, session volume ([usually sets × reps × weight](https://en.wikipedia.org/wiki/Strength_training)) and [estimated one-rep max](/blogs/estimated-one-rep-max) (about the most you could lift once). That history stays with the exercise when you switch programs, as long as the name stays the same.
+Each strength exercise has a History chart. It tracks max weight, session volume ([usually sets × reps × weight](https://en.wikipedia.org/wiki/Strength_training)) and [estimated one-rep max](/blogs/estimated-one-rep-max) ([about the most you could lift once](https://en.wikipedia.org/wiki/One-repetition_maximum)). That history stays with the exercise when you switch programs, as long as the name stays the same.
 
 > "I built GYM because I wanted an app that just tracks my workout. Other apps were bloated with extras like how to do each exercise, and building a workout meant typing the same sets in again and again. I wanted something I could use with one hand, with everything a tap away and nothing else in the way."
 
@@ -79,7 +79,7 @@ GYM has no free plan, no Apple Watch app, no rest timer and no social feed. It a
 - **No free plan.** It's free to download, but [tracking needs a plan](/faq). The Annual plan starts with a 1-week free trial.
 - **It costs more.** [GYM's Annual plan](/pricing) is $39.99 a year. Strong lists $29.99 and Hevy lists $23.99.
 - **No coaching.** It won't tell you how to train. You bring the program.
-- **No data export or import.** You can't send your history out as a CSV file or bring it in from another app.
+- **No CSV export or import.** You can't send your history out as a CSV file or bring one in from another app.
 - **No Android.** GYM is built for iPhone. There's no Android version yet.
 - **It's small.** GYM has [19 ratings on the App Store](https://apps.apple.com/us/app/strength-log-by-gym/id1661838502). Strong and Hevy have 109K each.
 

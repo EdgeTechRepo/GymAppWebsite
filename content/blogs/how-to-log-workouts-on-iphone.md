@@ -32,7 +32,7 @@ In Apple's guide to [formatting notes](https://support.apple.com/guide/iphone/cr
 
 One trick: make each set a checklist item, like "Bench 135 x 8". Tap the circle when the set is done. It feels great, like popping bubble wrap.
 
-**The catch:** you type every set by hand, every workout. And Notes won't chart anything or tell you what you lifted last time. You'll scroll back to find it.
+**The catch:** you type every set by hand, every workout. And to see what you lifted last time, you scroll back through old notes.
 
 ## Can you use Numbers as a workout log?
 
@@ -65,7 +65,7 @@ That's handy for closing your rings. **It's not a lifting log**, though. It know
 
 Not live, with only an iPhone. Apple says an iPhone on its own can start six outdoor types, like walks, runs, hikes and rides, and that you get all workout types with an Apple Watch.
 
-The [Fitness app guide](https://support.apple.com/guide/iphone/start-a-workout-in-fitness-iph8475d8510/ios) names six iPhone-only types. They're Outdoor Walk, Outdoor Run, Hiking, Outdoor Push Walking Pace, Outdoor Push Running Pace and Outdoor Cycle. Strength types aren't on that list. On an Apple Watch, the Workout app [does list](https://support.apple.com/en-us/105089) two: Traditional Strength Training and Functional Strength Training.
+The [Fitness app guide](https://support.apple.com/guide/iphone/start-a-workout-in-fitness-iph8475d8510/ios) names the six types you can do with just an iPhone. They're Outdoor Walk, Outdoor Run, Hiking, Outdoor Push Walking Pace, Outdoor Push Running Pace and Outdoor Cycle. Strength types aren't on that list. On an Apple Watch, the Workout app [lists](https://support.apple.com/en-us/105089) Traditional Strength Training and Functional Strength Training.
 
 You can also [log a past workout](https://support.apple.com/guide/iphone/log-a-workout-iphf16df7c54/ios) in Fitness. Apple lists four fields. They're duration, start time, active calories and effort. Effort needs an Apple Watch. **Apple lists no field for sets, reps or weight.**
 
@@ -76,7 +76,7 @@ Notes and Numbers can hold your sets, but you type all of it. Health and Fitness
 | Option | Saves sets, reps and weight? | Speed between sets | Charts for each lift |
 |---|---|---|---|
 | Apple Notes | Yes, if you type them | Slow: type every set | No |
-| Numbers | Yes, if you type them | Slow: tiny cells | Only if you build them |
+| Numbers | Yes, if you type them | Slow: tiny cells | [Only if you build them](https://support.apple.com/guide/numbers-iphone/add-column-bar-line-area-pie-donut-radar-tan727160fa/ios) |
 | Health app | Not in Apple's steps (calories, start and end time) | Fast, after the workout | No |
 | Fitness app | Not in Apple's fields (duration, time, calories, effort) | Fast, after the workout | No |
 | Workout log app (GYM) | Yes, filled in from your plan | One tap per set | Yes: max weight, volume and estimated one-rep max |
@@ -91,7 +91,7 @@ Here's how it works in [GYM: Progress Tracker](/), our workout log for iPhone:
 - **Tap to log.** Each set shows its planned reps and weight. One tap marks it done, with a little buzz.
 - **Fix a set in seconds.** Got 6 reps instead of 8? Tap the set again and spin the wheels.
 - **Your plan keeps up.** Change a weight mid-workout, and the next session starts from the new number.
-- **See your progress.** Each exercise's History chart shows max weight, session volume and estimated one-rep max. That's the most you could likely lift for one rep, worked out from your sets. (To estimate a single lift on the web, try our free [one-rep max calculator](/one-rep-max-calculator).)
+- **See your progress.** Each strength exercise's History chart shows max weight, session volume and estimated one-rep max. That's the [most you could likely lift for one rep](https://en.wikipedia.org/wiki/One-repetition_maximum), worked out from your sets. (To estimate a single lift on the web, try our free [one-rep max calculator](/one-rep-max-calculator).)
 
 GYM won't tell you how to train, and it has no Apple Watch app. If you're weighing other apps, see [how GYM, Strong and Hevy compare](/blogs/best-workout-tracker-app-iphone).
 
