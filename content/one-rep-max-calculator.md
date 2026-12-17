@@ -67,4 +67,4 @@ Estimate it from your sets each session and keep the numbers for each lift. One 
 
 [GYM: Progress Tracker](/) does it for you. Log each set in one tap, and every exercise gets a chart of your max weight, session volume and estimated one-rep max. The history stays with the exercise even when you switch programs.
 
-*Written by [Kevin Zhang](/about), who has lifted for 10 years and built GYM: Progress Tracker. He's a lifter who builds software, not a coach.*
+*Written by [Kevin Zhang](/about), who has lifted for 10 years and built GYM: Progress Tracker.*

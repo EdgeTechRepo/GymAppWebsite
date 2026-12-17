@@ -37,6 +37,7 @@ const About = ({ data }) => {
                 {markdownify(paragraph, "p", "mx-auto mt-4 max-w-[640px]")}
               </div>
             ))}
+            {info.video && (
             <iframe
               style={{ aspectRatio: 1.72 }}
               className="w-full sm:mx-auto sm:w-[60%]"
@@ -46,6 +47,7 @@ const About = ({ data }) => {
               referrerPolicy="strict-origin-when-cross-origin"
               allowFullScreen
             ></iframe>
+            )}
             <DownloadButton />
             <div className="section">
               <h3>Connect With Me</h3>

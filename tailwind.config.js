@@ -48,6 +48,8 @@ module.exports = {
         light: theme.colors.default.text_color.light,
         dark: theme.colors.default.text_color.dark,
         primary: theme.colors.default.theme_color.primary,
+        // Darker primary for text and links: 4.9:1 contrast on white (primary is 2.4:1).
+        "primary-dark": "#0e7c8e",
         secondary: theme.colors.default.theme_color.secondary,
         body: theme.colors.default.theme_color.body,
         border: theme.colors.default.theme_color.border,

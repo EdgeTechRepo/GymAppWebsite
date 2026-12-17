@@ -57,9 +57,9 @@ sections:
 
   - title: "Who is this weight lifting tracker app for?"
     content: |
-      It's for lifters past the beginner stage who already follow a program, their own or a standard split. If you want an app to tell you how to train, this isn't it.
+      It's for lifters past the beginner stage who already follow a program, their own or a standard split. You already know how you want to train. GYM just tracks it fast.
 
-      GYM was built by [Kevin Zhang](/about), who has lifted for 10 years and isn't a coach. The app keeps an accurate record of what you lifted, so you can decide what to do next.
+      GYM was built by [Kevin Zhang](/about), who has lifted for 10 years. The app keeps an accurate record of what you lifted, so you can decide what to do next.
 
   - title: "Does it work on Android or Apple Watch?"
     content: |

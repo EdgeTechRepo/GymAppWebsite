@@ -86,7 +86,10 @@ const Header = () => {
                       href={menu.url}
                       onClick={() => setNavOpen(false)}
                       className={`nav-link block ${
-                        router.asPath === menu.url ? "nav-link-active" : ""
+                        router.asPath === menu.url ||
+                        (menu.url !== "/" && router.asPath.startsWith(`${menu.url}/`))
+                          ? "nav-link-active"
+                          : ""
                       }`}
                     >
                       {menu.name}
