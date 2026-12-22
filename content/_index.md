@@ -69,13 +69,13 @@ sections:
 
   - title: "Is there a version without a subscription?"
     content: |
-      Yes: Lifetime is $119.99 once, with no renewal. If you'd rather start small, Monthly is $4.99 a month and Annual is $39.99 a year with a 1-week free trial.
+      Yes: Lifetime is $99.99 once, with no renewal. If you'd rather start small, Monthly is $4.99 a month and Annual is $29.99 a year with a 1-week free trial.
 
       | Plan | Price | Free trial | Renews |
       |------|-------|------------|--------|
       | Monthly | $4.99 a month | No | Every month |
-      | Annual | $39.99 a year | 1 week | Every year |
-      | Lifetime | $119.99 once | No | Never |
+      | Annual | $29.99 a year | 1 week | Every year |
+      | Lifetime | $99.99 once | No | Never |
 
       Every plan unlocks the same app; [compare the three plans](/pricing). The download is free, and tracking needs a plan. Apple bills every plan, so you [cancel a subscription](https://support.apple.com/en-us/118428) in Settings: tap your name, then Subscriptions.
 

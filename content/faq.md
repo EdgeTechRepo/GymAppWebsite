@@ -12,7 +12,7 @@ faqs:
   answer: "One week, on the Annual plan. If you cancel before the week ends, you aren't charged. The Monthly and Lifetime plans don't include a trial."
 
 - title: What do the Monthly, Annual and Lifetime plans include?
-  answer: "All three unlock the same app. Monthly is $4.99 a month, Annual is $39.99 a year, and Lifetime is $119.99 once, with no renewal. The only differences are how you pay and that Annual comes with the free trial."
+  answer: "All three unlock the same app. Monthly is $4.99 a month, Annual is $29.99 a year, and Lifetime is $99.99 once, with no renewal. The only differences are how you pay and that Annual comes with the free trial."
 
 - title: Does it work on Android?
   answer: "Not yet. GYM: Progress Tracker is iPhone only for now."

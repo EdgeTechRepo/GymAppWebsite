@@ -40,7 +40,7 @@ Hevy, Strong and GYM all sell a one-time lifetime plan. **You pay once and skip 
 |---|---|---|---|
 | [Hevy Pro](https://apps.apple.com/us/app/hevy-workout-tracker-gym-log/id1458862350) | $74.99 | $23.99 | About 3.1 |
 | [Strong PRO](https://apps.apple.com/us/app/strong-workout-tracker-gym-log/id464254577) | $79.99 or $99.99 (both listed) | $29.99 (also listed at $23.99) | About 2.7 to 4.2 |
-| [GYM: Progress Tracker](https://apps.apple.com/us/app/strength-log-by-gym/id1661838502) | $119.99 | $39.99 | About 3.0 |
+| [GYM: Progress Tracker](https://apps.apple.com/us/app/strength-log-by-gym/id1661838502) | $99.99 | $29.99 | About 3.3 |
 
 Strong's page lists two "Forever" prices, $79.99 and $99.99, and doesn't say which one you'll get. Its yearly price is fuzzy too: the description says $29.99 a year, while the purchase list also shows $23.99. That's why its range is so wide.
 
@@ -52,9 +52,9 @@ A lifetime plan is worth it if you'll use the app longer than its break-even poi
 
 Here's the math for GYM:
 
-- $119.99 ÷ $39.99 = about 3. So Lifetime costs the same as 3 years of Annual.
-- Use it for 4 years and you've saved one year's price.
-- Against Monthly at $4.99, it's $119.99 ÷ $4.99 = about 24 months. That's 2 years.
+- $99.99 ÷ $29.99 = about 3.3. So Lifetime costs about the same as 3 years and 4 months of Annual.
+- Use it for 4 years and you've saved about $20 (4 × $29.99 = $119.96).
+- Against Monthly at $4.99, it's $99.99 ÷ $4.99 = about 20 months. That's under 2 years.
 
 The same math works for any app. Hevy: $74.99 ÷ $23.99 = about 3.1 years. Strong: $79.99 ÷ $29.99 = about 2.7 years, and $99.99 ÷ $23.99 = about 4.2 years.
 
@@ -80,9 +80,9 @@ There's nothing to subscribe to. The downside is that **you'll type every set wi
 
 ## Where does GYM fit?
 
-You don't have to subscribe to GYM. **Lifetime is $119.99, once, with no renewal.**
+You don't have to subscribe to GYM. **Lifetime is $99.99, once, with no renewal.**
 
-All three plans open up the same app: Monthly at $4.99, Annual at $39.99 and Lifetime at $119.99. There are no extra features to buy later. See [what each plan includes](/pricing), or read the [FAQ on cancelling and refunds](/faq).
+All three plans open up the same app: Monthly at $4.99, Annual at $29.99 and Lifetime at $99.99. There are no extra features to buy later. See [what each plan includes](/pricing), or read the [FAQ on cancelling and refunds](/faq).
 
 It's built for lifters who already follow a program. Your planned weight and reps are filled in, so logging a set takes one tap. Still comparing? Here's [how to choose a weightlifting app](/blogs/how-to-choose-a-weightlifting-app), or why a [simple workout log app](/blogs/simple-workout-log-app) can beat a busy one.
 
