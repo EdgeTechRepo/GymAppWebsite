@@ -1,7 +1,7 @@
 ---
 title: "Contact Us"
-meta_title: "Contact GYM: Progress Tracker support"
-description: "Get help with GYM: Progress Tracker. Email [support@getyourmetrics.com](mailto:support@getyourmetrics.com), or check the FAQ for the free trial, plans, backups and cancelling."
+meta_title: "Contact GYM: Workout Progress Tracker support"
+description: "Get help with GYM: Workout Progress Tracker. Email [support@getyourmetrics.com](mailto:support@getyourmetrics.com), or check the FAQ for the free trial, plans, backups and cancelling."
 layout: "contact"
 draft: false
 info:

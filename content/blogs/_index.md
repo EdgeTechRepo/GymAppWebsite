@@ -1,4 +1,4 @@
 ---
-title: "GYM: Progress Tracker Blog"
+title: "GYM: Workout Progress Tracker Blog"
 description: "Articles on logging workouts, tracking progressive overload and getting more out of your strength training."
 ---

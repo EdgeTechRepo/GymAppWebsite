@@ -28,7 +28,7 @@ That's all a simple workout log needs, and it works for almost any program. Each
 
 ## What does a filled-in workout log look like?
 
-A filled-in log has one row per set: the weight, the reps you planned and the reps you got. Here's a Push day from one of the starter programs in [GYM: Progress Tracker](/), on a day when a couple of sets fell short.
+A filled-in log has one row per set: the weight, the reps you planned and the reps you got. Here's a Push day from one of the starter programs in [GYM: Workout Progress Tracker](/), on a day when a couple of sets fell short.
 
 **Date:** Dec 15 · **Workout:** Push
 
@@ -102,4 +102,4 @@ Think of it as the template that fills itself in. GYM is free to download for iP
 
 ---
 
-**Kevin Zhang** has lifted for 10 years and builds software. He made [GYM: Progress Tracker](/), a simple workout log for iPhone. [More about Kevin](/about).
+**Kevin Zhang** has lifted for 10 years and builds software. He made [GYM: Workout Progress Tracker](/), a simple workout log for iPhone. [More about Kevin](/about).

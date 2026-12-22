@@ -24,7 +24,7 @@ In a simple app, yes. The set already shows the weight and reps you planned, so 
 
 Typing is the slow part of most logs. Weight, reps, next field, repeat, all while your heart rate comes down. Pre-filled sets fix that.
 
-In [GYM: Progress Tracker](/), each set shows its planned reps and weight. **One tap marks it done**, with a small buzz so you know it worked. If you got 6 reps instead of 8, tap it again and spin the wheel to fix it.
+In [GYM: Workout Progress Tracker](/), each set shows its planned reps and weight. **One tap marks it done**, with a small buzz so you know it worked. If you got 6 reps instead of 8, tap it again and spin the wheel to fix it.
 
 ## Sign 2: Does it know your plan before you walk in?
 
@@ -98,4 +98,4 @@ But if you know your program and just want logging to be fast, a simple app does
 
 ---
 
-**Kevin Zhang** has lifted for 10 years and builds software. He made [GYM: Progress Tracker](/), a simple workout log for iPhone. [More about Kevin](/about).
+**Kevin Zhang** has lifted for 10 years and builds software. He made [GYM: Workout Progress Tracker](/), a simple workout log for iPhone. [More about Kevin](/about).

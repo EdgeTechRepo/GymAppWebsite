@@ -1,11 +1,11 @@
 ---
 title: Frequently Asked Questions
-meta_title: "FAQ: GYM: Progress Tracker"
-description: "Answers about GYM: Progress Tracker: the free trial, Monthly, Annual and Lifetime plans, cloud backup, cancelling, and building your own program."
+meta_title: "FAQ: GYM: Workout Progress Tracker"
+description: "Answers about GYM: Workout Progress Tracker: the free trial, Monthly, Annual and Lifetime plans, cloud backup, cancelling, and building your own program."
 layout: faq
 draft: false
 faqs:
-- title: "Is GYM: Progress Tracker free?"
+- title: "Is GYM: Workout Progress Tracker free?"
   answer: "The app is free to download. Tracking needs a plan, and the Annual plan starts with a 1-week free trial. See [Pricing](/pricing) for all three plans."
 
 - title: How long is the free trial?
@@ -15,7 +15,7 @@ faqs:
   answer: "All three unlock the same app. Monthly is $4.99 a month, Annual is $29.99 a year, and Lifetime is $99.99 once, with no renewal. The only differences are how you pay and that Annual comes with the free trial."
 
 - title: Does it work on Android?
-  answer: "Not yet. GYM: Progress Tracker is iPhone only for now."
+  answer: "Not yet. GYM: Workout Progress Tracker is iPhone only for now."
 
 - title: Are my workouts backed up?
   answer: "Yes. You sign in with Apple or Google, and on a paid plan your workouts back up to the cloud. On a new iPhone, sign in with the same account and choose Restore to bring them back. During the free trial, workouts stay on your phone until the paid plan starts. Free promotions, such as free Lifetime access, don't include cloud backup: your workouts are saved only on your phone and can't be restored on another one."
