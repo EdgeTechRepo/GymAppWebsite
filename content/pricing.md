@@ -1,7 +1,7 @@
 ---
 title: Pricing
 meta_title: "Pricing: GYM: Progress Tracker"
-description: "GYM: Progress Tracker costs $4.99 a month, $39.99 a year with a 1-week free trial, or $119.99 once for Lifetime. Every plan unlocks the full app."
+description: "GYM: Progress Tracker costs $4.99 a month, $29.99 a year with a 1-week free trial, or $99.99 once for Lifetime. Every plan unlocks the full app."
 layout: pricing
 draft: false
 plans:
@@ -20,7 +20,7 @@ plans:
 
 - title: Annual
   subtitle: Includes a 1-week free trial
-  price: 39.99
+  price: 29.99
   type: year
   recommended: true
   features:
@@ -34,7 +34,7 @@ plans:
 
 - title: Lifetime
   subtitle: Pay once, keep it forever
-  price: 119.99
+  price: 99.99
   type: one-time
   features:
     - One-tap set tracking

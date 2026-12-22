@@ -37,7 +37,7 @@ In GYM, each set already shows the weight and reps you planned. **One tap logs i
 - [Strong's free version](https://apps.apple.com/us/app/strong-workout-tracker-gym-log/id464254577) "can save unlimited workouts, but is limited to 3 custom routines." Strong PRO is $4.99 a month or $29.99 a year. The same listing shows two "Forever" prices, $79.99 and $99.99.
 - [Hevy is "Free, with no ads"](https://apps.apple.com/us/app/hevy-workout-tracker-gym-log/id1458862350). Hevy Pro is listed at $23.99 a year or $74.99 for lifetime.
 - [GymGoal Pro](https://apps.apple.com/us/app/gymgoal-pro/id571824492) costs $8.99 up front, with no in-app purchases.
-- [GYM's plans](/pricing) are $4.99 a month, $39.99 a year or $119.99 once. Tracking needs a plan. The Annual plan starts with a 1-week free trial.
+- [GYM's plans](/pricing) are $4.99 a month, $29.99 a year or $99.99 once. Tracking needs a plan. The Annual plan starts with a 1-week free trial.
 
 If your split has three workouts, like Push, Pull and Legs, that's exactly Strong's free limit. Count the workouts in your own split before you commit. If you hate subscriptions, see our guide to [workout apps without a subscription](/blogs/workout-app-without-subscription).
 
@@ -95,7 +95,7 @@ Then think about your next phone. If you might switch to Android, pick an app th
 |---|---|---|
 | A program to follow | Hevy, Boostcamp, JEFIT | Hevy Trainer (Pro), 14,000+ free Boostcamp programs, JEFIT's AI Coach (Elite) |
 | Free with no ads | Hevy, Boostcamp | Both say no ads on the App Store |
-| To pay once | GymGoal Pro, Hevy, Strong, GYM | GymGoal Pro is $8.99 up front. Lifetime: Hevy $74.99, [Strong](https://apps.apple.com/us/app/strong-workout-tracker-gym-log/id464254577) $79.99 or $99.99 (both listed), GYM $119.99 |
+| To pay once | GymGoal Pro, Hevy, Strong, GYM | GymGoal Pro is $8.99 up front. Lifetime: Hevy $74.99, [Strong](https://apps.apple.com/us/app/strong-workout-tracker-gym-log/id464254577) $79.99 or $99.99 (both listed), GYM $99.99 |
 | An Apple Watch app | Strong, Hevy, JEFIT, Boostcamp, GymGoal Pro | All list watch support |
 | A rest timer | Strong, Hevy | Both list built-in rest timers |
 | A social feed | Hevy | Follow friends and see their workouts |

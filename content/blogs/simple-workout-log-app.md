@@ -84,7 +84,7 @@ You give up extras. GYM has **no rest timer, no Apple Watch app, no social feed 
 
 So the clock on the gym wall is your rest timer now.
 
-It's also not free. The app is free to download, but tracking needs a plan: $4.99 a month, $39.99 a year, or $119.99 once for Lifetime. The Annual plan starts with a 1-week free trial, and every plan gets you the same app. GYM is built for iPhone.
+It's also not free. The app is free to download, but tracking needs a plan: $4.99 a month, $29.99 a year, or $99.99 once for Lifetime. The Annual plan starts with a 1-week free trial, and every plan gets you the same app. GYM is built for iPhone.
 
 ## Who should pick a fuller app instead?
 
