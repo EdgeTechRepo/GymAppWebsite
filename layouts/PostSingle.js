@@ -34,7 +34,7 @@ const TocList = ({ headings }) => (
 const DownloadCard = () => (
   <div className="rounded-xl border border-border bg-white p-6 text-center shadow-sm">
     <Image src="/images/logo.png" alt="" width={56} height={56} className="mx-auto rounded-xl" />
-    <p className="mt-3 font-bold text-dark">GYM: Progress Tracker</p>
+    <p className="mt-3 font-bold text-dark">GYM: Workout Progress Tracker</p>
     <p className="mt-2 text-sm leading-relaxed text-[#4b5563]">
       A simple workout log for iPhone. Build your program once, then log each set with one tap.
     </p>
@@ -43,7 +43,7 @@ const DownloadCard = () => (
         width={150}
         height={40}
         src="/images/download_from_apple_store.svg"
-        alt="Download GYM: Progress Tracker on the App Store"
+        alt="Download GYM: Workout Progress Tracker on the App Store"
       />
     </a>
     <p className="mt-2 text-xs text-text">Free to download</p>
@@ -116,7 +116,7 @@ const PostSingle = ({ frontmatter, content, mdxContent, slug, related = [] }) =>
                 </span>
                 <div>
                   <Link href="/about" className="font-bold text-dark hover:text-primary-dark">{authorName}</Link>
-                  <div className="text-[#4b5563]">Founder of GYM: Progress Tracker</div>
+                  <div className="text-[#4b5563]">Founder of GYM: Workout Progress Tracker</div>
                 </div>
               </div>
               <div className="text-[#4b5563]">

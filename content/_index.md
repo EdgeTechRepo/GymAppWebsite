@@ -1,13 +1,13 @@
 ---
-meta_title: "Workout Tracker App for iPhone | GYM: Progress Tracker"
-description: "GYM: Progress Tracker is a workout tracker app for iPhone. Log each set in one tap, chart every lift, and try the Annual plan free for 1 week."
+meta_title: "Workout Tracker App for iPhone | GYM: Workout Progress Tracker"
+description: "GYM: Workout Progress Tracker is a workout tracker app for iPhone. Log each set in one tap, chart every lift, and try the Annual plan free for 1 week."
 
 # Description of the app in the MobileApplication structured data
 app_description: "A workout tracker app for iPhone. Log each set in one tap, chart max weight, volume and estimated one-rep max for every exercise, and back up your workouts to the cloud."
 
 banner:
   title: The iPhone workout tracker app that logs a set in one tap
-  content: "GYM: Progress Tracker is a workout tracker app for lifters who already know what they're doing. You build the program and do the lifting. The app fills in your planned weight and reps, so one tap logs each set, and every lift gets its own progress chart. Focus on training, not tracking."
+  content: "GYM: Workout Progress Tracker is a workout tracker app for lifters who already know what they're doing. You build the program and do the lifting. The app fills in your planned weight and reps, so one tap logs each set, and every lift gets its own progress chart. Focus on training, not tracking."
   note: "The Annual plan starts with a [1-week free trial](/pricing)."
 
 # Each section is one question (H2) with its answer. A section with an
@@ -63,7 +63,7 @@ sections:
 
   - title: "Does it work on Android or Apple Watch?"
     content: |
-      No. GYM: Progress Tracker is built for iPhone, and there's no Android or Apple Watch app yet.
+      No. GYM: Workout Progress Tracker is built for iPhone, and there's no Android or Apple Watch app yet.
 
       The [App Store listing](https://apps.apple.com/us/app/strength-log-by-gym/id1661838502) shows it needs iOS 16.4 or later.
 
@@ -85,7 +85,7 @@ sections:
 
       During the free trial, workouts stay on your phone until the paid plan starts. The FAQ covers [restoring a plan after a reinstall](/faq).
 
-reviews_title: "What do lifters say about GYM: Progress Tracker?"
+reviews_title: "What do lifters say about GYM: Workout Progress Tracker?"
 reviews_content: "It has a 5.0-star average from [19 ratings on the US App Store](https://apps.apple.com/us/app/strength-log-by-gym/id1661838502) (December 2026). One reviewer wrote that \"the single touch tracking for sets is great\" and called out the calculated one-rep maxes."
 
 reviews: 

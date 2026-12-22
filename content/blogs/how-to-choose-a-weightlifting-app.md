@@ -12,7 +12,7 @@ Search "best weightlifting app" and you'll get a different winner on every list.
 
 So instead of a ranking, here are seven questions. Answer them, and the right lifting app gets pretty obvious.
 
-Full disclosure: I built one of these apps, [GYM: Progress Tracker](/). I'll tell you when it's the wrong pick too.
+Full disclosure: I built one of these apps, [GYM: Workout Progress Tracker](/). I'll tell you when it's the wrong pick too.
 
 ## 1. Do you already have a program?
 
@@ -112,4 +112,4 @@ GYM is free to download for iPhone, and the Annual plan starts with a [1-week fr
 
 ---
 
-**Kevin Zhang** has lifted for 10 years and builds software. He made [GYM: Progress Tracker](/), a simple workout log for iPhone. [More about Kevin](/about).
+**Kevin Zhang** has lifted for 10 years and builds software. He made [GYM: Workout Progress Tracker](/), a simple workout log for iPhone. [More about Kevin](/about).

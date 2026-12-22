@@ -10,7 +10,7 @@ draft: false
 
 Nobody wants another monthly bill just to count reps. So here are your real choices on iPhone. The prices come from each app's US App Store page, checked on December 15, 2026.
 
-One thing up front: we make GYM: Progress Tracker, and it's free to download, but tracking needs a plan. It does have a one-time Lifetime plan, and we'll show you how it stacks up.
+One thing up front: we make GYM: Workout Progress Tracker, and it's free to download, but tracking needs a plan. It does have a one-time Lifetime plan, and we'll show you how it stacks up.
 
 ## What are your options if you hate subscriptions?
 
@@ -40,7 +40,7 @@ Hevy, Strong and GYM all sell a one-time lifetime plan. **You pay once and skip 
 |---|---|---|---|
 | [Hevy Pro](https://apps.apple.com/us/app/hevy-workout-tracker-gym-log/id1458862350) | $74.99 | $23.99 | About 3.1 |
 | [Strong PRO](https://apps.apple.com/us/app/strong-workout-tracker-gym-log/id464254577) | $79.99 or $99.99 (both listed) | $29.99 (also listed at $23.99) | About 2.7 to 4.2 |
-| [GYM: Progress Tracker](https://apps.apple.com/us/app/strength-log-by-gym/id1661838502) | $99.99 | $29.99 | About 3.3 |
+| [GYM: Workout Progress Tracker](https://apps.apple.com/us/app/strength-log-by-gym/id1661838502) | $99.99 | $29.99 | About 3.3 |
 
 Strong's page lists two "Forever" prices, $79.99 and $99.99, and doesn't say which one you'll get. Its yearly price is fuzzy too: the description says $29.99 a year, while the purchase list also shows $23.99. That's why its range is so wide.
 
@@ -103,4 +103,4 @@ Want to try GYM before you decide? It's free to download for iPhone, and the Ann
 
 ---
 
-**Kevin Zhang** has lifted for 10 years and builds software. He made [GYM: Progress Tracker](/), a simple workout log for iPhone. [More about Kevin](/about).
+**Kevin Zhang** has lifted for 10 years and builds software. He made [GYM: Workout Progress Tracker](/), a simple workout log for iPhone. [More about Kevin](/about).

@@ -65,7 +65,7 @@ Notebooks never run out of battery. They do get sweaty.
 
 The quickest way is a workout log app that knows your program, so you tap each set instead of typing it. Notes or a spreadsheet works too, but you'll type every set.
 
-We compare five ways in our guide to [logging workouts on iPhone](/blogs/how-to-log-workouts-on-iphone). In [GYM: Progress Tracker](/), it goes like this:
+We compare five ways in our guide to [logging workouts on iPhone](/blogs/how-to-log-workouts-on-iphone). In [GYM: Workout Progress Tracker](/), it goes like this:
 
 1. **Build your program once.** Add your workouts and exercises with their sets, reps and weights. New accounts also get three starter programs: Full Body, Upper Lower and Push Pull Legs.
 2. **Open a workout.** Each set already shows its planned reps and weight.
@@ -75,7 +75,7 @@ We compare five ways in our guide to [logging workouts on iPhone](/blogs/how-to-
 
 In our founder's words:
 
-> "I've been lifting for 10 years, and I built GYM: Progress Tracker to log my own training: build a program once, tap through your sets at the gym, and see each lift's progress on a chart."
+> "I've been lifting for 10 years, and I built GYM: Workout Progress Tracker to log my own training: build a program once, tap through your sets at the gym, and see each lift's progress on a chart."
 
 ## What's the difference between a workout log and a workout journal?
 
@@ -100,4 +100,4 @@ If an app sounds easier, GYM is free to download for iPhone, and the Annual plan
 
 ---
 
-**Kevin Zhang** has lifted for 10 years and builds software. He made [GYM: Progress Tracker](/), a simple workout log for iPhone. [More about Kevin](/about).
+**Kevin Zhang** has lifted for 10 years and builds software. He made [GYM: Workout Progress Tracker](/), a simple workout log for iPhone. [More about Kevin](/about).

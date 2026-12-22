@@ -92,7 +92,7 @@ This is where estimates really earn their keep. Your program might have you doin
 
 ## Which app charts your estimated one rep max for each exercise?
 
-[GYM: Progress Tracker](/) does. Other apps chart it too: [Strong](https://apps.apple.com/us/app/strong-workout-tracker-gym-log/id464254577) lists "graphs for Volume and 1RM Progression." In GYM, every strength exercise gets a History screen, and its one chart has a Max 1RM tab.
+[GYM: Workout Progress Tracker](/) does. Other apps chart it too: [Strong](https://apps.apple.com/us/app/strong-workout-tracker-gym-log/id464254577) lists "graphs for Volume and 1RM Progression." In GYM, every strength exercise gets a History screen, and its one chart has a Max 1RM tab.
 
 How it works in GYM:
 
@@ -112,4 +112,4 @@ GYM is free to download for iPhone, and the Annual plan starts with a [1-week fr
 
 ---
 
-**Kevin Zhang** has lifted for 10 years and builds software. He made [GYM: Progress Tracker](/), a simple workout log for iPhone. [More about Kevin](/about).
+**Kevin Zhang** has lifted for 10 years and builds software. He made [GYM: Workout Progress Tracker](/), a simple workout log for iPhone. [More about Kevin](/about).

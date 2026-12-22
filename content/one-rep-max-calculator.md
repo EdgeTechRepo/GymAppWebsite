@@ -24,7 +24,7 @@ faqs:
 
 closing:
   title: "Track your estimated one rep max automatically"
-  content: "[GYM: Progress Tracker](/) logs each set in one tap and charts your estimated one-rep max for every exercise, using the Epley formula. It's free to download for iPhone; the Annual plan starts with a [1-week free trial](/pricing)."
+  content: "[GYM: Workout Progress Tracker](/) logs each set in one tap and charts your estimated one-rep max for every exercise, using the Epley formula. It's free to download for iPhone; the Annual plan starts with a [1-week free trial](/pricing)."
 ---
 
 ## What is a one rep max?
@@ -65,6 +65,6 @@ The rep max chart works the other way. It shows roughly how much you could lift 
 
 Estimate it from your sets each session and keep the numbers for each lift. One estimate tells you where you are today; the useful part is seeing it change over weeks and months. A notebook or spreadsheet can do that if you keep doing the math by hand.
 
-[GYM: Progress Tracker](/) does it for you. Log each set in one tap, and every exercise gets a chart of your max weight, session volume and estimated one-rep max. The history stays with the exercise even when you switch programs.
+[GYM: Workout Progress Tracker](/) does it for you. Log each set in one tap, and every exercise gets a chart of your max weight, session volume and estimated one-rep max. The history stays with the exercise even when you switch programs.
 
-*Written by [Kevin Zhang](/about), who has lifted for 10 years and built GYM: Progress Tracker.*
+*Written by [Kevin Zhang](/about), who has lifted for 10 years and built GYM: Workout Progress Tracker.*

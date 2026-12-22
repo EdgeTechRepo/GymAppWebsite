@@ -104,7 +104,7 @@ You have a few options:
 - **A spreadsheet:** multiply weight by reps in one column and add it up. Set it up once and it does the math every time.
 - **An app:** log your sets and the totals are done for you.
 
-In [GYM: Progress Tracker](/), every strength exercise has a History chart. Its Session Volume tab adds up your actual reps × weight for each session. Tap over to Max Weight or Max 1RM to see your other numbers.
+In [GYM: Workout Progress Tracker](/), every strength exercise has a History chart. Its Session Volume tab adds up your actual reps × weight for each session. Tap over to Max Weight or Max 1RM to see your other numbers.
 
 The chart shows up to 30 sessions at a time, so you see the trend, not just last Tuesday. And you never have to multiply 185 by 23 between sets.
 
@@ -112,4 +112,4 @@ GYM is free to download for iPhone, and the Annual plan starts with a [1-week fr
 
 ---
 
-**Kevin Zhang** has lifted for 10 years and builds software. He made [GYM: Progress Tracker](/), a simple workout log for iPhone. [More about Kevin](/about).
+**Kevin Zhang** has lifted for 10 years and builds software. He made [GYM: Workout Progress Tracker](/), a simple workout log for iPhone. [More about Kevin](/about).

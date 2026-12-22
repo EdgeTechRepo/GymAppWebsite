@@ -85,7 +85,7 @@ Notes and Numbers can hold your sets, but you type all of it. Health and Fitness
 
 The fastest way is a workout log app that already knows your program. You plan your sets once, then you tap instead of type.
 
-Here's how it works in [GYM: Progress Tracker](/), our workout log for iPhone:
+Here's how it works in [GYM: Workout Progress Tracker](/), our workout log for iPhone:
 
 - **Build your program once.** Add your workouts and exercises with sets, reps and weight. New accounts also get three starter programs: Full Body, Upper Lower and Push Pull Legs.
 - **Tap to log.** Each set shows its planned reps and weight. One tap marks it done, with a little buzz.
@@ -109,4 +109,4 @@ GYM is free to download for iPhone, and the Annual plan starts with a [1-week fr
 
 ---
 
-**Kevin Zhang** has lifted for 10 years and builds software. He made [GYM: Progress Tracker](/), a simple workout log for iPhone. [More about Kevin](/about).
+**Kevin Zhang** has lifted for 10 years and builds software. He made [GYM: Workout Progress Tracker](/), a simple workout log for iPhone. [More about Kevin](/about).

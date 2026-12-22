@@ -94,7 +94,7 @@ The log's job is to show you exactly when progress stopped, and what you were do
 
 **Yes, and it saves you the math.** A good tracking app adds up the numbers and draws the chart, so all you do is log your sets.
 
-[GYM: Progress Tracker](/) is listed on the App Store as a [Progressive Overload Tracker](https://apps.apple.com/us/app/strength-log-by-gym/id1661838502). It handles each step like this:
+[GYM: Workout Progress Tracker](/) is our workout log for iPhone, and it's [on the App Store](https://apps.apple.com/us/app/strength-log-by-gym/id1661838502). It handles each step like this:
 
 - **Logging:** you build your program once. Each set shows the weight and reps you planned, and one tap logs it.
 - **Changing the plan:** if you change a set's goal reps or weight during a workout, GYM saves it to your program. Next session starts from the new numbers.
@@ -108,4 +108,4 @@ GYM is free to download for iPhone, and the Annual plan starts with a [1-week fr
 
 ---
 
-**Kevin Zhang** has lifted for 10 years and builds software. He made [GYM: Progress Tracker](/), a simple workout log for iPhone. [More about Kevin](/about).
+**Kevin Zhang** has lifted for 10 years and builds software. He made [GYM: Workout Progress Tracker](/), a simple workout log for iPhone. [More about Kevin](/about).

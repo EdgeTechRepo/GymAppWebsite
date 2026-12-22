@@ -1,12 +1,12 @@
 {
   "site": {
-    "title": "GYM: Progress Tracker",
+    "title": "GYM: Workout Progress Tracker",
     "base_url": "https://www.getyourmetrics.com",
     "favicon": "/images/favicon.png",
     "logo": "/images/logo.png",
     "logo_width": "48",
     "logo_height": "48",
-    "logo_text": "GYM: Progress Tracker"
+    "logo_text": "GYM: Workout Progress Tracker"
   },
   "appStore": {
     "apple": "https://apps.apple.com/us/app/strength-log-by-gym/id1661838502"
@@ -29,6 +29,6 @@
   "metadata": {
     "meta_author": "Kevin Zhang",
     "meta_image": "/images/og_image.jpg",
-    "meta_description": "GYM: Progress Tracker is a simple iPhone workout log. Build your program, log sets in one tap, and chart your strength and one-rep max over time."
+    "meta_description": "GYM: Workout Progress Tracker is a simple iPhone workout log. Build your program, log sets in one tap, and chart your strength and one-rep max over time."
   }
 }
